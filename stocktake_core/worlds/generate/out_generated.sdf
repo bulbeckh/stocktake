@@ -17,13 +17,14 @@
     <!-- Robot type -->
 	<include>
 		<uri>model://robot-lidar</uri>
-		<pose degrees='true'>10 1 0.1 0 0 0</pose>
+		<pose degrees='true'>5 1 0.1 0 0 0</pose>
 	</include>
     
     <!-- TEMPORARY WALL WEST -->
     <model name="wall_west">
         <static>true</static>
-        <pose>14.1 5 1.5 0 0 0</pose>
+        <!--pose>14.1 5 1.5 0 0 0</pose-->
+        <pose>7.6 5 1.5 0 0 0</pose>
         <link name="link">
           <visual name="visual">
             <geometry>
@@ -70,457 +71,67 @@
       <uri>model://shelf-a</uri>
       <name>shelf_5</name>
       <static>true</static>
-      <pose degrees="true">5.5 0 0 0 0 0</pose>
+      <pose degrees="true">3.5 2.5 0 0 0 180</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_6</name>
       <static>true</static>
-      <pose degrees="true">6.5 0 0 0 0 0</pose>
+      <pose degrees="true">2.5 2.5 0 0 0 0</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_7</name>
       <static>true</static>
-      <pose degrees="true">7.5 0 0 0 0 0</pose>
+      <pose degrees="true">4.5 2.5 0 0 0 180</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_8</name>
       <static>true</static>
-      <pose degrees="true">8.5 0 0 0 0 0</pose>
+      <pose degrees="true">3.5 2.5 0 0 0 0</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_9</name>
       <static>true</static>
-      <pose degrees="true">3.5 2.5 0 0 0 180</pose>
+      <pose degrees="true">0 1 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_10</name>
       <static>true</static>
-      <pose degrees="true">2.5 2.5 0 0 0 0</pose>
+      <pose degrees="true">0 2 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_11</name>
       <static>true</static>
-      <pose degrees="true">3.5 5 0 0 0 180</pose>
+      <pose degrees="true">0 3 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_12</name>
       <static>true</static>
-      <pose degrees="true">2.5 5 0 0 0 0</pose>
+      <pose degrees="true">0 4 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_13</name>
       <static>true</static>
-      <pose degrees="true">3.5 7.5 0 0 0 180</pose>
+      <pose degrees="true">0 5 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_14</name>
       <static>true</static>
-      <pose degrees="true">2.5 7.5 0 0 0 0</pose>
+      <pose degrees="true">12 5 0 0 0 90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_15</name>
       <static>true</static>
-      <pose degrees="true">4.5 2.5 0 0 0 180</pose>
+      <pose degrees="true">2.5 2 0 0 0 90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_16</name>
       <static>true</static>
-      <pose degrees="true">3.5 2.5 0 0 0 0</pose>
+      <pose degrees="true">4.5 3 0 0 0 -90</pose>
 </include><include>
       <uri>model://shelf-a</uri>
       <name>shelf_17</name>
       <static>true</static>
-      <pose degrees="true">4.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_18</name>
-      <static>true</static>
-      <pose degrees="true">3.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_19</name>
-      <static>true</static>
-      <pose degrees="true">4.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_20</name>
-      <static>true</static>
-      <pose degrees="true">3.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_21</name>
-      <static>true</static>
-      <pose degrees="true">5.5 2.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_22</name>
-      <static>true</static>
-      <pose degrees="true">4.5 2.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_23</name>
-      <static>true</static>
-      <pose degrees="true">5.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_24</name>
-      <static>true</static>
-      <pose degrees="true">4.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_25</name>
-      <static>true</static>
-      <pose degrees="true">5.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_26</name>
-      <static>true</static>
-      <pose degrees="true">4.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_27</name>
-      <static>true</static>
-      <pose degrees="true">6.5 2.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_28</name>
-      <static>true</static>
-      <pose degrees="true">5.5 2.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_29</name>
-      <static>true</static>
-      <pose degrees="true">6.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_30</name>
-      <static>true</static>
-      <pose degrees="true">5.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_31</name>
-      <static>true</static>
-      <pose degrees="true">6.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_32</name>
-      <static>true</static>
-      <pose degrees="true">5.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_33</name>
-      <static>true</static>
-      <pose degrees="true">7.5 2.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_34</name>
-      <static>true</static>
-      <pose degrees="true">6.5 2.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_35</name>
-      <static>true</static>
-      <pose degrees="true">7.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_36</name>
-      <static>true</static>
-      <pose degrees="true">6.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_37</name>
-      <static>true</static>
-      <pose degrees="true">7.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_38</name>
-      <static>true</static>
-      <pose degrees="true">6.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_39</name>
-      <static>true</static>
-      <pose degrees="true">8.5 2.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_40</name>
-      <static>true</static>
-      <pose degrees="true">7.5 2.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_41</name>
-      <static>true</static>
-      <pose degrees="true">8.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_42</name>
-      <static>true</static>
-      <pose degrees="true">7.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_43</name>
-      <static>true</static>
-      <pose degrees="true">8.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_44</name>
-      <static>true</static>
-      <pose degrees="true">7.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_45</name>
-      <static>true</static>
-      <pose degrees="true">9.5 2.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_46</name>
-      <static>true</static>
-      <pose degrees="true">8.5 2.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_47</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_48</name>
-      <static>true</static>
-      <pose degrees="true">8.5 5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_49</name>
-      <static>true</static>
-      <pose degrees="true">9.5 7.5 0 0 0 180</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_50</name>
-      <static>true</static>
-      <pose degrees="true">8.5 7.5 0 0 0 0</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_51</name>
-      <static>true</static>
-      <pose degrees="true">0 1 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_52</name>
-      <static>true</static>
-      <pose degrees="true">0 2 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_53</name>
-      <static>true</static>
-      <pose degrees="true">0 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_54</name>
-      <static>true</static>
-      <pose degrees="true">0 4 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_55</name>
-      <static>true</static>
-      <pose degrees="true">0 5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_56</name>
-      <static>true</static>
-      <pose degrees="true">0 6 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_57</name>
-      <static>true</static>
-      <pose degrees="true">0 7 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_58</name>
-      <static>true</static>
-      <pose degrees="true">0 8 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_59</name>
-      <static>true</static>
-      <pose degrees="true">0 9 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_60</name>
-      <static>true</static>
-      <pose degrees="true">0 10 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_61</name>
-      <static>true</static>
-      <pose degrees="true">12 5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_62</name>
-      <static>true</static>
-      <pose degrees="true">2.5 2 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_63</name>
-      <static>true</static>
-      <pose degrees="true">2.5 4.5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_64</name>
-      <static>true</static>
-      <pose degrees="true">2.5 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_65</name>
-      <static>true</static>
-      <pose degrees="true">9.5 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_66</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5.5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_67</name>
-      <static>true</static>
-      <pose degrees="true">9.5 8 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_68</name>
-      <static>true</static>
-      <pose degrees="true">12 6 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_69</name>
-      <static>true</static>
-      <pose degrees="true">2.5 2 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_70</name>
-      <static>true</static>
-      <pose degrees="true">2.5 4.5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_71</name>
-      <static>true</static>
-      <pose degrees="true">2.5 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_72</name>
-      <static>true</static>
-      <pose degrees="true">9.5 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_73</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5.5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_74</name>
-      <static>true</static>
-      <pose degrees="true">9.5 8 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_75</name>
-      <static>true</static>
-      <pose degrees="true">12 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_76</name>
-      <static>true</static>
-      <pose degrees="true">2.5 2 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_77</name>
-      <static>true</static>
-      <pose degrees="true">2.5 4.5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_78</name>
-      <static>true</static>
-      <pose degrees="true">2.5 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_79</name>
-      <static>true</static>
-      <pose degrees="true">9.5 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_80</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5.5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_81</name>
-      <static>true</static>
-      <pose degrees="true">9.5 8 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_82</name>
-      <static>true</static>
-      <pose degrees="true">12 8 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_83</name>
-      <static>true</static>
-      <pose degrees="true">2.5 2 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_84</name>
-      <static>true</static>
-      <pose degrees="true">2.5 4.5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_85</name>
-      <static>true</static>
-      <pose degrees="true">2.5 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_86</name>
-      <static>true</static>
-      <pose degrees="true">9.5 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_87</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5.5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_88</name>
-      <static>true</static>
-      <pose degrees="true">9.5 8 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_89</name>
-      <static>true</static>
-      <pose degrees="true">12 9 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_90</name>
-      <static>true</static>
-      <pose degrees="true">2.5 2 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_91</name>
-      <static>true</static>
-      <pose degrees="true">2.5 4.5 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_92</name>
-      <static>true</static>
-      <pose degrees="true">2.5 7 0 0 0 90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_93</name>
-      <static>true</static>
-      <pose degrees="true">9.5 3 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_94</name>
-      <static>true</static>
-      <pose degrees="true">9.5 5.5 0 0 0 -90</pose>
-</include><include>
-      <uri>model://shelf-a</uri>
-      <name>shelf_95</name>
-      <static>true</static>
-      <pose degrees="true">9.5 8 0 0 0 -90</pose>
+      <pose degrees="true">7.5 0 0 0 0 90</pose>
 </include><include>
     <uri>model://wall-east</uri>
     <name>wall_east</name>
@@ -533,6 +144,7 @@
 </include>
 <include>
     <uri>model://wall-north</uri>
+    <pose>0 -5 0 0 0 0</pose>
     <name>wall_north</name>
     <static>true</static>
 </include>
@@ -2047,1011 +1659,2212 @@
     </light>
 </link>
 </model>
-<include>
+<model name="cereal_base_0">
+        <pose degrees="true">4.0 2.75 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_0</name>
             <static>true</static>
-            <pose degrees="true">6.25 2.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_0</uid>
+            <data>data for tag 0</data>
+        </plugin>
+        </model><model name="cereal_base_1">
+        <pose degrees="true">7.25 0.25 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_1</name>
             <static>true</static>
-            <pose degrees="true">6.75 0.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_1</uid>
+            <data>data for tag 1</data>
+        </plugin>
+        </model><model name="cereal_base_2">
+        <pose degrees="true">3.25 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_2</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.25 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_2</uid>
+            <data>data for tag 2</data>
+        </plugin>
+        </model><model name="cereal_base_3">
+        <pose degrees="true">1.0 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_3</name>
             <static>true</static>
-            <pose degrees="true">4.0 5.25 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_3</uid>
+            <data>data for tag 3</data>
+        </plugin>
+        </model><model name="cereal_base_4">
+        <pose degrees="true">4.75 2.5 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_4</name>
             <static>true</static>
-            <pose degrees="true">11.75 8.25 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_4</uid>
+            <data>data for tag 4</data>
+        </plugin>
+        </model><model name="cereal_base_5">
+        <pose degrees="true">2.0 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_5</name>
             <static>true</static>
-            <pose degrees="true">6.25 7.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_5</uid>
+            <data>data for tag 5</data>
+        </plugin>
+        </model><model name="cereal_base_6">
+        <pose degrees="true">0.25 1.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_6</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_6</uid>
+            <data>data for tag 6</data>
+        </plugin>
+        </model><model name="cereal_base_7">
+        <pose degrees="true">0.25 1.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_7</name>
             <static>true</static>
-            <pose degrees="true">3.25 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_7</uid>
+            <data>data for tag 7</data>
+        </plugin>
+        </model><model name="cereal_base_8">
+        <pose degrees="true">2.25 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_8</name>
             <static>true</static>
-            <pose degrees="true">7.75 4.75 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_8</uid>
+            <data>data for tag 8</data>
+        </plugin>
+        </model><model name="cereal_base_9">
+        <pose degrees="true">11.75 5.25 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_9</name>
             <static>true</static>
-            <pose degrees="true">0.25 4.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_9</uid>
+            <data>data for tag 9</data>
+        </plugin>
+        </model><model name="cereal_base_10">
+        <pose degrees="true">2.25 2.25 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_10</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.5 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_10</uid>
+            <data>data for tag 10</data>
+        </plugin>
+        </model><model name="cereal_base_11">
+        <pose degrees="true">0.25 4.5 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_11</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_11</uid>
+            <data>data for tag 11</data>
+        </plugin>
+        </model><model name="cereal_base_12">
+        <pose degrees="true">0.25 0.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_12</name>
             <static>true</static>
-            <pose degrees="true">4.75 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_12</uid>
+            <data>data for tag 12</data>
+        </plugin>
+        </model><model name="cereal_base_13">
+        <pose degrees="true">4.75 2.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_13</name>
             <static>true</static>
-            <pose degrees="true">0.25 6.75 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_13</uid>
+            <data>data for tag 13</data>
+        </plugin>
+        </model><model name="cereal_base_14">
+        <pose degrees="true">2.25 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_14</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.25 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_14</uid>
+            <data>data for tag 14</data>
+        </plugin>
+        </model><model name="cereal_base_15">
+        <pose degrees="true">1.0 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_15</name>
             <static>true</static>
-            <pose degrees="true">0.25 4.25 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_15</uid>
+            <data>data for tag 15</data>
+        </plugin>
+        </model><model name="cereal_base_16">
+        <pose degrees="true">0.75 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_16</name>
             <static>true</static>
-            <pose degrees="true">0.25 1.25 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_16</uid>
+            <data>data for tag 16</data>
+        </plugin>
+        </model><model name="cereal_base_17">
+        <pose degrees="true">4.75 2.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_17</name>
             <static>true</static>
-            <pose degrees="true">6.25 2.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_17</uid>
+            <data>data for tag 17</data>
+        </plugin>
+        </model><model name="cereal_base_18">
+        <pose degrees="true">7.25 0.75 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_18</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.75 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_18</uid>
+            <data>data for tag 18</data>
+        </plugin>
+        </model><model name="cereal_base_19">
+        <pose degrees="true">3.75 2.75 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_19</name>
             <static>true</static>
-            <pose degrees="true">3.0 4.75 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_19</uid>
+            <data>data for tag 19</data>
+        </plugin>
+        </model><model name="cereal_base_20">
+        <pose degrees="true">0.25 4.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_20</name>
             <static>true</static>
-            <pose degrees="true">0.25 1.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_20</uid>
+            <data>data for tag 20</data>
+        </plugin>
+        </model><model name="cereal_base_21">
+        <pose degrees="true">0.25 2.25 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_21</name>
             <static>true</static>
-            <pose degrees="true">3.0 7.75 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_21</uid>
+            <data>data for tag 21</data>
+        </plugin>
+        </model><model name="cereal_base_22">
+        <pose degrees="true">0.25 4.75 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_22</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_22</uid>
+            <data>data for tag 22</data>
+        </plugin>
+        </model><model name="cereal_base_23">
+        <pose degrees="true">0.25 0.75 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_23</name>
             <static>true</static>
-            <pose degrees="true">9.0 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_23</uid>
+            <data>data for tag 23</data>
+        </plugin>
+        </model><model name="cereal_base_24">
+        <pose degrees="true">2.25 2.5 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_24</name>
             <static>true</static>
-            <pose degrees="true">9.0 2.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_24</uid>
+            <data>data for tag 24</data>
+        </plugin>
+        </model><model name="cereal_base_25">
+        <pose degrees="true">11.75 5.25 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_25</name>
             <static>true</static>
-            <pose degrees="true">5.25 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_25</uid>
+            <data>data for tag 25</data>
+        </plugin>
+        </model><model name="cereal_base_26">
+        <pose degrees="true">4.25 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_26</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.5 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_26</uid>
+            <data>data for tag 26</data>
+        </plugin>
+        </model><model name="cereal_base_27">
+        <pose degrees="true">4.0 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_27</name>
             <static>true</static>
-            <pose degrees="true">5.0 0.25 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_27</uid>
+            <data>data for tag 27</data>
+        </plugin>
+        </model><model name="cereal_base_28">
+        <pose degrees="true">3.75 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_28</name>
             <static>true</static>
-            <pose degrees="true">3.25 4.75 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_28</uid>
+            <data>data for tag 28</data>
+        </plugin>
+        </model><model name="cereal_base_29">
+        <pose degrees="true">4.75 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_29</name>
             <static>true</static>
-            <pose degrees="true">0.25 9.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_29</uid>
+            <data>data for tag 29</data>
+        </plugin>
+        </model><model name="cereal_base_30">
+        <pose degrees="true">7.25 0.75 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_30</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.5 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_30</uid>
+            <data>data for tag 30</data>
+        </plugin>
+        </model><model name="cereal_base_31">
+        <pose degrees="true">0.25 0.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_31</name>
             <static>true</static>
-            <pose degrees="true">6.25 2.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_31</uid>
+            <data>data for tag 31</data>
+        </plugin>
+        </model><model name="cereal_base_32">
+        <pose degrees="true">0.25 3.5 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_32</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.75 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_32</uid>
+            <data>data for tag 32</data>
+        </plugin>
+        </model><model name="cereal_base_33">
+        <pose degrees="true">0.25 1.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_33</name>
             <static>true</static>
-            <pose degrees="true">7.25 5.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_33</uid>
+            <data>data for tag 33</data>
+        </plugin>
+        </model><model name="cereal_base_34">
+        <pose degrees="true">2.0 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_34</name>
             <static>true</static>
-            <pose degrees="true">11.75 5.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_34</uid>
+            <data>data for tag 34</data>
+        </plugin>
+        </model><model name="cereal_base_35">
+        <pose degrees="true">0.25 3.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_35</name>
             <static>true</static>
-            <pose degrees="true">0.25 6.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_35</uid>
+            <data>data for tag 35</data>
+        </plugin>
+        </model><model name="cereal_base_36">
+        <pose degrees="true">7.25 0.5 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_36</name>
             <static>true</static>
-            <pose degrees="true">7.75 5.25 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_36</uid>
+            <data>data for tag 36</data>
+        </plugin>
+        </model><model name="cereal_base_37">
+        <pose degrees="true">4.75 2.5 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_37</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.0 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_37</uid>
+            <data>data for tag 37</data>
+        </plugin>
+        </model><model name="cereal_base_38">
+        <pose degrees="true">0.25 0.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_38</name>
             <static>true</static>
-            <pose degrees="true">5.75 0.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_38</uid>
+            <data>data for tag 38</data>
+        </plugin>
+        </model><model name="cereal_base_39">
+        <pose degrees="true">0.25 3.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_39</name>
             <static>true</static>
-            <pose degrees="true">2.25 4.75 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_39</uid>
+            <data>data for tag 39</data>
+        </plugin>
+        </model><model name="cereal_base_40">
+        <pose degrees="true">1.0 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_40</name>
             <static>true</static>
-            <pose degrees="true">8.25 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_40</uid>
+            <data>data for tag 40</data>
+        </plugin>
+        </model><model name="cereal_base_41">
+        <pose degrees="true">0.25 0.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_41</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_41</uid>
+            <data>data for tag 41</data>
+        </plugin>
+        </model><model name="cereal_base_42">
+        <pose degrees="true">7.25 0.5 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_42</name>
             <static>true</static>
-            <pose degrees="true">6.75 0.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_42</uid>
+            <data>data for tag 42</data>
+        </plugin>
+        </model><model name="cereal_base_43">
+        <pose degrees="true">3.75 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_43</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_43</uid>
+            <data>data for tag 43</data>
+        </plugin>
+        </model><model name="cereal_base_44">
+        <pose degrees="true">1.25 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_44</name>
             <static>true</static>
-            <pose degrees="true">3.25 5.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_44</uid>
+            <data>data for tag 44</data>
+        </plugin>
+        </model><model name="cereal_base_45">
+        <pose degrees="true">0.25 2.5 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_45</name>
             <static>true</static>
-            <pose degrees="true">7.0 0.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_45</uid>
+            <data>data for tag 45</data>
+        </plugin>
+        </model><model name="cereal_base_46">
+        <pose degrees="true">0.25 4.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_46</name>
             <static>true</static>
-            <pose degrees="true">0.25 2.5 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_46</uid>
+            <data>data for tag 46</data>
+        </plugin>
+        </model><model name="cereal_base_47">
+        <pose degrees="true">11.75 5.75 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_47</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_47</uid>
+            <data>data for tag 47</data>
+        </plugin>
+        </model><model name="cereal_base_48">
+        <pose degrees="true">4.0 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_48</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.25 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_48</uid>
+            <data>data for tag 48</data>
+        </plugin>
+        </model><model name="cereal_base_49">
+        <pose degrees="true">11.75 5.5 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_49</name>
             <static>true</static>
-            <pose degrees="true">3.0 7.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_49</uid>
+            <data>data for tag 49</data>
+        </plugin>
+        </model><model name="cereal_base_50">
+        <pose degrees="true">4.75 2.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_50</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.5 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_50</uid>
+            <data>data for tag 50</data>
+        </plugin>
+        </model><model name="cereal_base_51">
+        <pose degrees="true">0.25 3.25 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_51</name>
             <static>true</static>
-            <pose degrees="true">0.25 2.25 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_51</uid>
+            <data>data for tag 51</data>
+        </plugin>
+        </model><model name="cereal_base_52">
+        <pose degrees="true">4.75 2.75 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_52</name>
             <static>true</static>
-            <pose degrees="true">3.25 2.75 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_52</uid>
+            <data>data for tag 52</data>
+        </plugin>
+        </model><model name="cereal_base_53">
+        <pose degrees="true">3.25 2.75 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_53</name>
             <static>true</static>
-            <pose degrees="true">11.75 5.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_53</uid>
+            <data>data for tag 53</data>
+        </plugin>
+        </model><model name="cereal_base_54">
+        <pose degrees="true">1.25 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_54</name>
             <static>true</static>
-            <pose degrees="true">6.25 7.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_54</uid>
+            <data>data for tag 54</data>
+        </plugin>
+        </model><model name="cereal_base_55">
+        <pose degrees="true">0.25 1.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_55</name>
             <static>true</static>
-            <pose degrees="true">9.75 4.75 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_55</uid>
+            <data>data for tag 55</data>
+        </plugin>
+        </model><model name="cereal_base_56">
+        <pose degrees="true">4.25 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_56</name>
             <static>true</static>
-            <pose degrees="true">7.0 2.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_56</uid>
+            <data>data for tag 56</data>
+        </plugin>
+        </model><model name="cereal_base_57">
+        <pose degrees="true">5.25 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_57</name>
             <static>true</static>
-            <pose degrees="true">8.25 2.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_57</uid>
+            <data>data for tag 57</data>
+        </plugin>
+        </model><model name="cereal_base_58">
+        <pose degrees="true">3.0 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_58</name>
             <static>true</static>
-            <pose degrees="true">2.75 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_58</uid>
+            <data>data for tag 58</data>
+        </plugin>
+        </model><model name="cereal_base_59">
+        <pose degrees="true">2.75 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_59</name>
             <static>true</static>
-            <pose degrees="true">3.75 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_59</uid>
+            <data>data for tag 59</data>
+        </plugin>
+        </model><model name="cereal_base_60">
+        <pose degrees="true">3.0 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_60</name>
             <static>true</static>
-            <pose degrees="true">5.75 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_60</uid>
+            <data>data for tag 60</data>
+        </plugin>
+        </model><model name="cereal_base_61">
+        <pose degrees="true">3.75 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_61</name>
             <static>true</static>
-            <pose degrees="true">9.0 2.25 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_61</uid>
+            <data>data for tag 61</data>
+        </plugin>
+        </model><model name="cereal_base_62">
+        <pose degrees="true">4.0 2.25 1.45 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_62</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_62</uid>
+            <data>data for tag 62</data>
+        </plugin>
+        </model><model name="cereal_base_63">
+        <pose degrees="true">5.0 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_63</name>
             <static>true</static>
-            <pose degrees="true">8.0 2.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_63</uid>
+            <data>data for tag 63</data>
+        </plugin>
+        </model><model name="cereal_base_64">
+        <pose degrees="true">4.25 2.75 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_64</name>
             <static>true</static>
-            <pose degrees="true">11.75 8.25 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_64</uid>
+            <data>data for tag 64</data>
+        </plugin>
+        </model><model name="cereal_base_65">
+        <pose degrees="true">4.75 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_65</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_65</uid>
+            <data>data for tag 65</data>
+        </plugin>
+        </model><model name="cereal_base_66">
+        <pose degrees="true">0.25 4.25 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_66</name>
             <static>true</static>
-            <pose degrees="true">11.75 6.75 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_66</uid>
+            <data>data for tag 66</data>
+        </plugin>
+        </model><model name="cereal_base_67">
+        <pose degrees="true">4.75 2.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_67</name>
             <static>true</static>
-            <pose degrees="true">7.75 5.25 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_67</uid>
+            <data>data for tag 67</data>
+        </plugin>
+        </model><model name="cereal_base_68">
+        <pose degrees="true">2.75 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_68</name>
             <static>true</static>
-            <pose degrees="true">0.25 3.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_68</uid>
+            <data>data for tag 68</data>
+        </plugin>
+        </model><model name="cereal_base_69">
+        <pose degrees="true">2.75 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_69</name>
             <static>true</static>
-            <pose degrees="true">8.0 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_69</uid>
+            <data>data for tag 69</data>
+        </plugin>
+        </model><model name="cereal_base_70">
+        <pose degrees="true">3.25 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_70</name>
             <static>true</static>
-            <pose degrees="true">7.75 2.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_70</uid>
+            <data>data for tag 70</data>
+        </plugin>
+        </model><model name="cereal_base_71">
+        <pose degrees="true">0.25 1.5 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_71</name>
             <static>true</static>
-            <pose degrees="true">11.75 7.5 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_71</uid>
+            <data>data for tag 71</data>
+        </plugin>
+        </model><model name="cereal_base_72">
+        <pose degrees="true">3.25 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_72</name>
             <static>true</static>
-            <pose degrees="true">0.25 8.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_72</uid>
+            <data>data for tag 72</data>
+        </plugin>
+        </model><model name="cereal_base_73">
+        <pose degrees="true">2.25 2.5 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_73</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.0 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_73</uid>
+            <data>data for tag 73</data>
+        </plugin>
+        </model><model name="cereal_base_74">
+        <pose degrees="true">0.25 4.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_74</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_74</uid>
+            <data>data for tag 74</data>
+        </plugin>
+        </model><model name="cereal_base_75">
+        <pose degrees="true">0.25 3.75 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_75</name>
             <static>true</static>
-            <pose degrees="true">0.25 0.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_75</uid>
+            <data>data for tag 75</data>
+        </plugin>
+        </model><model name="cereal_base_76">
+        <pose degrees="true">3.0 2.75 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_76</name>
             <static>true</static>
-            <pose degrees="true">6.25 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_76</uid>
+            <data>data for tag 76</data>
+        </plugin>
+        </model><model name="cereal_base_77">
+        <pose degrees="true">4.75 2.25 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_77</name>
             <static>true</static>
-            <pose degrees="true">9.75 4.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_77</uid>
+            <data>data for tag 77</data>
+        </plugin>
+        </model><model name="cereal_base_78">
+        <pose degrees="true">4.25 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_78</name>
             <static>true</static>
-            <pose degrees="true">4.25 7.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_78</uid>
+            <data>data for tag 78</data>
+        </plugin>
+        </model><model name="cereal_base_79">
+        <pose degrees="true">0.25 4.5 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_79</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.75 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_79</uid>
+            <data>data for tag 79</data>
+        </plugin>
+        </model><model name="cereal_base_80">
+        <pose degrees="true">0.25 2.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_80</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_80</uid>
+            <data>data for tag 80</data>
+        </plugin>
+        </model><model name="cereal_base_81">
+        <pose degrees="true">0.75 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_81</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_81</uid>
+            <data>data for tag 81</data>
+        </plugin>
+        </model><model name="cereal_base_82">
+        <pose degrees="true">3.25 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_82</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.5 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_82</uid>
+            <data>data for tag 82</data>
+        </plugin>
+        </model><model name="cereal_base_83">
+        <pose degrees="true">0.25 3.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_83</name>
             <static>true</static>
-            <pose degrees="true">9.25 2.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_83</uid>
+            <data>data for tag 83</data>
+        </plugin>
+        </model><model name="cereal_base_84">
+        <pose degrees="true">0.25 4.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_84</name>
             <static>true</static>
-            <pose degrees="true">2.25 4.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_84</uid>
+            <data>data for tag 84</data>
+        </plugin>
+        </model><model name="cereal_base_85">
+        <pose degrees="true">4.25 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_85</name>
             <static>true</static>
-            <pose degrees="true">6.0 2.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_85</uid>
+            <data>data for tag 85</data>
+        </plugin>
+        </model><model name="cereal_base_86">
+        <pose degrees="true">3.75 2.75 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_86</name>
             <static>true</static>
-            <pose degrees="true">3.25 5.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_86</uid>
+            <data>data for tag 86</data>
+        </plugin>
+        </model><model name="cereal_base_87">
+        <pose degrees="true">0.25 3.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_87</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.25 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_87</uid>
+            <data>data for tag 87</data>
+        </plugin>
+        </model><model name="cereal_base_88">
+        <pose degrees="true">4.0 2.75 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_88</name>
             <static>true</static>
-            <pose degrees="true">5.75 7.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_88</uid>
+            <data>data for tag 88</data>
+        </plugin>
+        </model><model name="cereal_base_89">
+        <pose degrees="true">7.25 0.5 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_89</name>
             <static>true</static>
-            <pose degrees="true">8.25 4.75 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_89</uid>
+            <data>data for tag 89</data>
+        </plugin>
+        </model><model name="cereal_base_90">
+        <pose degrees="true">0.25 2.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_90</name>
             <static>true</static>
-            <pose degrees="true">6.75 5.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_90</uid>
+            <data>data for tag 90</data>
+        </plugin>
+        </model><model name="cereal_base_91">
+        <pose degrees="true">1.0 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_91</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_91</uid>
+            <data>data for tag 91</data>
+        </plugin>
+        </model><model name="cereal_base_92">
+        <pose degrees="true">3.25 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_92</name>
             <static>true</static>
-            <pose degrees="true">7.0 2.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_92</uid>
+            <data>data for tag 92</data>
+        </plugin>
+        </model><model name="cereal_base_93">
+        <pose degrees="true">0.25 2.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_93</name>
             <static>true</static>
-            <pose degrees="true">11.75 7.25 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_93</uid>
+            <data>data for tag 93</data>
+        </plugin>
+        </model><model name="cereal_base_94">
+        <pose degrees="true">0.25 4.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_94</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.25 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_94</uid>
+            <data>data for tag 94</data>
+        </plugin>
+        </model><model name="cereal_base_95">
+        <pose degrees="true">3.75 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_95</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_95</uid>
+            <data>data for tag 95</data>
+        </plugin>
+        </model><model name="cereal_base_96">
+        <pose degrees="true">3.0 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_96</name>
             <static>true</static>
-            <pose degrees="true">7.25 0.25 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_96</uid>
+            <data>data for tag 96</data>
+        </plugin>
+        </model><model name="cereal_base_97">
+        <pose degrees="true">1.75 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_97</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_97</uid>
+            <data>data for tag 97</data>
+        </plugin>
+        </model><model name="cereal_base_98">
+        <pose degrees="true">5.0 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_98</name>
             <static>true</static>
-            <pose degrees="true">4.25 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_98</uid>
+            <data>data for tag 98</data>
+        </plugin>
+        </model><model name="cereal_base_99">
+        <pose degrees="true">3.25 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_99</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.0 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_99</uid>
+            <data>data for tag 99</data>
+        </plugin>
+        </model><model name="cereal_base_100">
+        <pose degrees="true">0.25 2.25 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_100</name>
             <static>true</static>
-            <pose degrees="true">0.75 0.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_100</uid>
+            <data>data for tag 100</data>
+        </plugin>
+        </model><model name="cereal_base_101">
+        <pose degrees="true">4.75 2.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_101</name>
             <static>true</static>
-            <pose degrees="true">3.0 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_101</uid>
+            <data>data for tag 101</data>
+        </plugin>
+        </model><model name="cereal_base_102">
+        <pose degrees="true">4.25 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_102</name>
             <static>true</static>
-            <pose degrees="true">8.0 7.25 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_102</uid>
+            <data>data for tag 102</data>
+        </plugin>
+        </model><model name="cereal_base_103">
+        <pose degrees="true">5.25 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_103</name>
             <static>true</static>
-            <pose degrees="true">9.0 0.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_103</uid>
+            <data>data for tag 103</data>
+        </plugin>
+        </model><model name="cereal_base_104">
+        <pose degrees="true">2.75 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_104</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_104</uid>
+            <data>data for tag 104</data>
+        </plugin>
+        </model><model name="cereal_base_105">
+        <pose degrees="true">4.0 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_105</name>
             <static>true</static>
-            <pose degrees="true">11.75 7.25 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_105</uid>
+            <data>data for tag 105</data>
+        </plugin>
+        </model><model name="cereal_base_106">
+        <pose degrees="true">3.0 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_106</name>
             <static>true</static>
-            <pose degrees="true">6.0 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_106</uid>
+            <data>data for tag 106</data>
+        </plugin>
+        </model><model name="cereal_base_107">
+        <pose degrees="true">4.0 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_107</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.5 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_107</uid>
+            <data>data for tag 107</data>
+        </plugin>
+        </model><model name="cereal_base_108">
+        <pose degrees="true">4.0 2.25 0.9500000000000001 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_108</name>
             <static>true</static>
-            <pose degrees="true">2.75 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_108</uid>
+            <data>data for tag 108</data>
+        </plugin>
+        </model><model name="cereal_base_109">
+        <pose degrees="true">7.25 0.25 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_109</name>
             <static>true</static>
-            <pose degrees="true">6.75 2.25 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_109</uid>
+            <data>data for tag 109</data>
+        </plugin>
+        </model><model name="cereal_base_110">
+        <pose degrees="true">0.25 3.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_110</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.25 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_110</uid>
+            <data>data for tag 110</data>
+        </plugin>
+        </model><model name="cereal_base_111">
+        <pose degrees="true">0.25 3.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_111</name>
             <static>true</static>
-            <pose degrees="true">11.75 7.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_111</uid>
+            <data>data for tag 111</data>
+        </plugin>
+        </model><model name="cereal_base_112">
+        <pose degrees="true">11.75 5.5 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_112</name>
             <static>true</static>
-            <pose degrees="true">5.0 7.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_112</uid>
+            <data>data for tag 112</data>
+        </plugin>
+        </model><model name="cereal_base_113">
+        <pose degrees="true">11.75 5.5 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_113</name>
             <static>true</static>
-            <pose degrees="true">9.75 4.75 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_113</uid>
+            <data>data for tag 113</data>
+        </plugin>
+        </model><model name="cereal_base_114">
+        <pose degrees="true">4.25 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_114</name>
             <static>true</static>
-            <pose degrees="true">8.0 7.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_114</uid>
+            <data>data for tag 114</data>
+        </plugin>
+        </model><model name="cereal_base_115">
+        <pose degrees="true">3.25 2.25 0.9500000000000001 0 0 -90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_115</name>
             <static>true</static>
-            <pose degrees="true">9.0 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_115</uid>
+            <data>data for tag 115</data>
+        </plugin>
+        </model><model name="cereal_base_116">
+        <pose degrees="true">7.25 0.5 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_116</name>
             <static>true</static>
-            <pose degrees="true">7.25 7.75 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_116</uid>
+            <data>data for tag 116</data>
+        </plugin>
+        </model><model name="cereal_base_117">
+        <pose degrees="true">1.75 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_117</name>
             <static>true</static>
-            <pose degrees="true">7.75 0.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_117</uid>
+            <data>data for tag 117</data>
+        </plugin>
+        </model><model name="cereal_base_118">
+        <pose degrees="true">0.25 1.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_118</name>
             <static>true</static>
-            <pose degrees="true">5.25 2.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_118</uid>
+            <data>data for tag 118</data>
+        </plugin>
+        </model><model name="cereal_base_119">
+        <pose degrees="true">2.75 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_119</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_119</uid>
+            <data>data for tag 119</data>
+        </plugin>
+        </model><model name="cereal_base_120">
+        <pose degrees="true">2.25 2.25 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_120</name>
             <static>true</static>
-            <pose degrees="true">8.25 5.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_120</uid>
+            <data>data for tag 120</data>
+        </plugin>
+        </model><model name="cereal_base_121">
+        <pose degrees="true">2.25 2.75 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_121</name>
             <static>true</static>
-            <pose degrees="true">5.0 4.75 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_121</uid>
+            <data>data for tag 121</data>
+        </plugin>
+        </model><model name="cereal_base_122">
+        <pose degrees="true">3.0 2.25 1.45 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_122</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.5 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_122</uid>
+            <data>data for tag 122</data>
+        </plugin>
+        </model><model name="cereal_base_123">
+        <pose degrees="true">11.75 5.25 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_123</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.75 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_123</uid>
+            <data>data for tag 123</data>
+        </plugin>
+        </model><model name="cereal_base_124">
+        <pose degrees="true">1.25 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_124</name>
             <static>true</static>
-            <pose degrees="true">0.25 3.5 0.9500000000000001 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_124</uid>
+            <data>data for tag 124</data>
+        </plugin>
+        </model><model name="cereal_base_125">
+        <pose degrees="true">2.0 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_125</name>
             <static>true</static>
-            <pose degrees="true">3.0 2.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_125</uid>
+            <data>data for tag 125</data>
+        </plugin>
+        </model><model name="cereal_base_126">
+        <pose degrees="true">3.25 2.25 1.45 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_126</name>
             <static>true</static>
-            <pose degrees="true">0.25 3.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_126</uid>
+            <data>data for tag 126</data>
+        </plugin>
+        </model><model name="cereal_base_127">
+        <pose degrees="true">4.75 2.25 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_127</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.25 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_127</uid>
+            <data>data for tag 127</data>
+        </plugin>
+        </model><model name="cereal_base_128">
+        <pose degrees="true">0.75 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_128</name>
             <static>true</static>
-            <pose degrees="true">4.0 7.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_128</uid>
+            <data>data for tag 128</data>
+        </plugin>
+        </model><model name="cereal_base_129">
+        <pose degrees="true">0.25 0.5 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_129</name>
             <static>true</static>
-            <pose degrees="true">0.25 0.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_129</uid>
+            <data>data for tag 129</data>
+        </plugin>
+        </model><model name="cereal_base_130">
+        <pose degrees="true">2.25 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_130</name>
             <static>true</static>
-            <pose degrees="true">7.75 7.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_130</uid>
+            <data>data for tag 130</data>
+        </plugin>
+        </model><model name="cereal_base_131">
+        <pose degrees="true">0.25 1.25 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_131</name>
             <static>true</static>
-            <pose degrees="true">6.75 2.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_131</uid>
+            <data>data for tag 131</data>
+        </plugin>
+        </model><model name="cereal_base_132">
+        <pose degrees="true">0.25 4.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_132</name>
             <static>true</static>
-            <pose degrees="true">0.25 9.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_132</uid>
+            <data>data for tag 132</data>
+        </plugin>
+        </model><model name="cereal_base_133">
+        <pose degrees="true">3.75 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_133</name>
             <static>true</static>
-            <pose degrees="true">0.25 3.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_133</uid>
+            <data>data for tag 133</data>
+        </plugin>
+        </model><model name="cereal_base_134">
+        <pose degrees="true">4.0 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_134</name>
             <static>true</static>
-            <pose degrees="true">2.75 2.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_134</uid>
+            <data>data for tag 134</data>
+        </plugin>
+        </model><model name="cereal_base_135">
+        <pose degrees="true">0.25 3.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_135</name>
             <static>true</static>
-            <pose degrees="true">9.75 7.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_135</uid>
+            <data>data for tag 135</data>
+        </plugin>
+        </model><model name="cereal_base_136">
+        <pose degrees="true">3.75 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_136</name>
             <static>true</static>
-            <pose degrees="true">7.0 7.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_136</uid>
+            <data>data for tag 136</data>
+        </plugin>
+        </model><model name="cereal_base_137">
+        <pose degrees="true">0.25 0.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_137</name>
             <static>true</static>
-            <pose degrees="true">5.25 4.75 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_137</uid>
+            <data>data for tag 137</data>
+        </plugin>
+        </model><model name="cereal_base_138">
+        <pose degrees="true">2.25 2.75 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_138</name>
             <static>true</static>
-            <pose degrees="true">0.25 3.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_138</uid>
+            <data>data for tag 138</data>
+        </plugin>
+        </model><model name="cereal_base_139">
+        <pose degrees="true">4.25 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_139</name>
             <static>true</static>
-            <pose degrees="true">7.0 2.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_139</uid>
+            <data>data for tag 139</data>
+        </plugin>
+        </model><model name="cereal_base_140">
+        <pose degrees="true">3.0 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_140</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.25 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_140</uid>
+            <data>data for tag 140</data>
+        </plugin>
+        </model><model name="cereal_base_141">
+        <pose degrees="true">11.75 5.25 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_141</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_141</uid>
+            <data>data for tag 141</data>
+        </plugin>
+        </model><model name="cereal_base_142">
+        <pose degrees="true">4.75 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_142</name>
             <static>true</static>
-            <pose degrees="true">7.25 0.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_142</uid>
+            <data>data for tag 142</data>
+        </plugin>
+        </model><model name="cereal_base_143">
+        <pose degrees="true">0.25 1.25 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_143</name>
             <static>true</static>
-            <pose degrees="true">5.0 7.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_143</uid>
+            <data>data for tag 143</data>
+        </plugin>
+        </model><model name="cereal_base_144">
+        <pose degrees="true">5.25 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_144</name>
             <static>true</static>
-            <pose degrees="true">6.75 4.75 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_144</uid>
+            <data>data for tag 144</data>
+        </plugin>
+        </model><model name="cereal_base_145">
+        <pose degrees="true">0.75 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_145</name>
             <static>true</static>
-            <pose degrees="true">9.25 5.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_145</uid>
+            <data>data for tag 145</data>
+        </plugin>
+        </model><model name="cereal_base_146">
+        <pose degrees="true">4.75 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_146</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_146</uid>
+            <data>data for tag 146</data>
+        </plugin>
+        </model><model name="cereal_base_147">
+        <pose degrees="true">3.0 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_147</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_147</uid>
+            <data>data for tag 147</data>
+        </plugin>
+        </model><model name="cereal_base_148">
+        <pose degrees="true">2.25 2.75 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_148</name>
             <static>true</static>
-            <pose degrees="true">7.0 7.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_148</uid>
+            <data>data for tag 148</data>
+        </plugin>
+        </model><model name="cereal_base_149">
+        <pose degrees="true">3.0 2.25 0.9500000000000001 0 0 -90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_149</name>
             <static>true</static>
-            <pose degrees="true">9.0 2.75 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_149</uid>
+            <data>data for tag 149</data>
+        </plugin>
+        </model><model name="cereal_base_150">
+        <pose degrees="true">4.25 2.25 1.45 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_150</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.5 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_150</uid>
+            <data>data for tag 150</data>
+        </plugin>
+        </model><model name="cereal_base_151">
+        <pose degrees="true">0.25 0.75 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_151</name>
             <static>true</static>
-            <pose degrees="true">0.25 0.25 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_151</uid>
+            <data>data for tag 151</data>
+        </plugin>
+        </model><model name="cereal_base_152">
+        <pose degrees="true">11.75 5.75 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_152</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.75 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_152</uid>
+            <data>data for tag 152</data>
+        </plugin>
+        </model><model name="cereal_base_153">
+        <pose degrees="true">0.25 0.25 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_153</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.0 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_153</uid>
+            <data>data for tag 153</data>
+        </plugin>
+        </model><model name="cereal_base_154">
+        <pose degrees="true">4.25 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_154</name>
             <static>true</static>
-            <pose degrees="true">0.25 0.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_154</uid>
+            <data>data for tag 154</data>
+        </plugin>
+        </model><model name="cereal_base_155">
+        <pose degrees="true">3.25 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_155</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.75 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_155</uid>
+            <data>data for tag 155</data>
+        </plugin>
+        </model><model name="cereal_base_156">
+        <pose degrees="true">0.25 4.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_156</name>
             <static>true</static>
-            <pose degrees="true">0.25 6.75 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_156</uid>
+            <data>data for tag 156</data>
+        </plugin>
+        </model><model name="cereal_base_157">
+        <pose degrees="true">0.25 2.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_157</name>
             <static>true</static>
-            <pose degrees="true">9.75 4.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_157</uid>
+            <data>data for tag 157</data>
+        </plugin>
+        </model><model name="cereal_base_158">
+        <pose degrees="true">0.25 1.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_158</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.25 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_158</uid>
+            <data>data for tag 158</data>
+        </plugin>
+        </model><model name="cereal_base_159">
+        <pose degrees="true">5.0 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_159</name>
             <static>true</static>
-            <pose degrees="true">7.25 7.75 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_159</uid>
+            <data>data for tag 159</data>
+        </plugin>
+        </model><model name="cereal_base_160">
+        <pose degrees="true">2.25 2.25 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_160</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.0 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_160</uid>
+            <data>data for tag 160</data>
+        </plugin>
+        </model><model name="cereal_base_161">
+        <pose degrees="true">11.75 5.75 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_161</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.25 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_161</uid>
+            <data>data for tag 161</data>
+        </plugin>
+        </model><model name="cereal_base_162">
+        <pose degrees="true">5.25 0.25 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_162</name>
             <static>true</static>
-            <pose degrees="true">3.25 2.25 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_162</uid>
+            <data>data for tag 162</data>
+        </plugin>
+        </model><model name="cereal_base_163">
+        <pose degrees="true">2.75 2.25 1.45 0 0 -90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_163</name>
             <static>true</static>
-            <pose degrees="true">3.0 2.25 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_163</uid>
+            <data>data for tag 163</data>
+        </plugin>
+        </model><model name="cereal_base_164">
+        <pose degrees="true">0.25 2.5 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_164</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.25 0.9500000000000001 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_164</uid>
+            <data>data for tag 164</data>
+        </plugin>
+        </model><model name="cereal_base_165">
+        <pose degrees="true">11.75 5.5 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_165</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.75 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_165</uid>
+            <data>data for tag 165</data>
+        </plugin>
+        </model><model name="cereal_base_166">
+        <pose degrees="true">4.75 2.75 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_166</name>
             <static>true</static>
-            <pose degrees="true">3.75 2.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_166</uid>
+            <data>data for tag 166</data>
+        </plugin>
+        </model><model name="cereal_base_167">
+        <pose degrees="true">2.75 0.25 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_167</name>
             <static>true</static>
-            <pose degrees="true">2.25 4.75 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_167</uid>
+            <data>data for tag 167</data>
+        </plugin>
+        </model><model name="cereal_base_168">
+        <pose degrees="true">2.25 2.25 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_168</name>
             <static>true</static>
-            <pose degrees="true">4.75 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_168</uid>
+            <data>data for tag 168</data>
+        </plugin>
+        </model><model name="cereal_base_169">
+        <pose degrees="true">0.25 2.75 0.44999999999999996 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_169</name>
             <static>true</static>
-            <pose degrees="true">8.75 4.75 0.44999999999999996 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_169</uid>
+            <data>data for tag 169</data>
+        </plugin>
+        </model><model name="cereal_base_170">
+        <pose degrees="true">3.75 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_170</name>
             <static>true</static>
-            <pose degrees="true">8.75 7.25 1.45 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_170</uid>
+            <data>data for tag 170</data>
+        </plugin>
+        </model><model name="cereal_base_171">
+        <pose degrees="true">1.25 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_171</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.0 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_171</uid>
+            <data>data for tag 171</data>
+        </plugin>
+        </model><model name="cereal_base_172">
+        <pose degrees="true">4.0 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_172</name>
             <static>true</static>
-            <pose degrees="true">2.25 5.25 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_172</uid>
+            <data>data for tag 172</data>
+        </plugin>
+        </model><model name="cereal_base_173">
+        <pose degrees="true">5.0 0.25 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_173</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.5 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_173</uid>
+            <data>data for tag 173</data>
+        </plugin>
+        </model><model name="cereal_base_174">
+        <pose degrees="true">4.25 2.25 0.9500000000000001 0 0 -90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_174</name>
             <static>true</static>
-            <pose degrees="true">6.75 0.25 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_174</uid>
+            <data>data for tag 174</data>
+        </plugin>
+        </model><model name="cereal_base_175">
+        <pose degrees="true">2.75 2.25 0.9500000000000001 0 0 -90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_175</name>
             <static>true</static>
-            <pose degrees="true">11.75 6.75 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_175</uid>
+            <data>data for tag 175</data>
+        </plugin>
+        </model><model name="cereal_base_176">
+        <pose degrees="true">1.75 0.25 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_176</name>
             <static>true</static>
-            <pose degrees="true">9.0 7.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_176</uid>
+            <data>data for tag 176</data>
+        </plugin>
+        </model><model name="cereal_base_177">
+        <pose degrees="true">0.25 1.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_177</name>
             <static>true</static>
-            <pose degrees="true">5.0 7.25 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_177</uid>
+            <data>data for tag 177</data>
+        </plugin>
+        </model><model name="cereal_base_178">
+        <pose degrees="true">0.25 2.75 0.9500000000000001 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_178</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.75 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_178</uid>
+            <data>data for tag 178</data>
+        </plugin>
+        </model><model name="cereal_base_179">
+        <pose degrees="true">0.25 3.25 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_179</name>
             <static>true</static>
-            <pose degrees="true">7.0 2.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_179</uid>
+            <data>data for tag 179</data>
+        </plugin>
+        </model><model name="cereal_base_180">
+        <pose degrees="true">3.0 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_180</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.0 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_180</uid>
+            <data>data for tag 180</data>
+        </plugin>
+        </model><model name="cereal_base_181">
+        <pose degrees="true">3.0 2.75 1.45 0 0 90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_181</name>
             <static>true</static>
-            <pose degrees="true">2.25 2.5 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_181</uid>
+            <data>data for tag 181</data>
+        </plugin>
+        </model><model name="cereal_base_182">
+        <pose degrees="true">3.25 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_182</name>
             <static>true</static>
-            <pose degrees="true">5.75 0.25 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_182</uid>
+            <data>data for tag 182</data>
+        </plugin>
+        </model><model name="cereal_base_183">
+        <pose degrees="true">3.0 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_183</name>
             <static>true</static>
-            <pose degrees="true">7.75 5.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_183</uid>
+            <data>data for tag 183</data>
+        </plugin>
+        </model><model name="cereal_base_184">
+        <pose degrees="true">2.25 2.5 0.9500000000000001 0 0 180</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_184</name>
             <static>true</static>
-            <pose degrees="true">7.0 5.25 1.95 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_184</uid>
+            <data>data for tag 184</data>
+        </plugin>
+        </model><model name="cereal_base_185">
+        <pose degrees="true">4.0 2.25 1.95 0 0 -90</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_185</name>
             <static>true</static>
-            <pose degrees="true">11.75 7.75 1.95 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_185</uid>
+            <data>data for tag 185</data>
+        </plugin>
+        </model><model name="cereal_base_186">
+        <pose degrees="true">0.25 4.25 1.45 0 0 0</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_186</name>
             <static>true</static>
-            <pose degrees="true">9.25 7.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_186</uid>
+            <data>data for tag 186</data>
+        </plugin>
+        </model><model name="cereal_base_187">
+        <pose degrees="true">4.0 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_187</name>
             <static>true</static>
-            <pose degrees="true">6.0 4.75 0.9500000000000001 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_187</uid>
+            <data>data for tag 187</data>
+        </plugin>
+        </model><model name="cereal_base_188">
+        <pose degrees="true">3.75 2.75 0.9500000000000001 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_188</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_188</uid>
+            <data>data for tag 188</data>
+        </plugin>
+        </model><model name="cereal_base_189">
+        <pose degrees="true">7.25 0.25 0.44999999999999996 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_189</name>
             <static>true</static>
-            <pose degrees="true">3.25 2.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_189</uid>
+            <data>data for tag 189</data>
+        </plugin>
+        </model><model name="cereal_base_190">
+        <pose degrees="true">11.75 5.75 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_190</name>
             <static>true</static>
-            <pose degrees="true">0.25 9.5 0.44999999999999996 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_190</uid>
+            <data>data for tag 190</data>
+        </plugin>
+        </model><model name="cereal_base_191">
+        <pose degrees="true">4.75 2.5 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_191</name>
             <static>true</static>
-            <pose degrees="true">0.25 7.5 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_191</uid>
+            <data>data for tag 191</data>
+        </plugin>
+        </model><model name="cereal_base_192">
+        <pose degrees="true">2.75 2.25 0.44999999999999996 0 0 -90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_192</name>
             <static>true</static>
-            <pose degrees="true">5.25 7.25 1.95 0 0 -90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_192</uid>
+            <data>data for tag 192</data>
+        </plugin>
+        </model><model name="cereal_base_193">
+        <pose degrees="true">0.25 2.25 1.95 0 0 0</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_193</name>
             <static>true</static>
-            <pose degrees="true">4.0 5.25 0.9500000000000001 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_193</uid>
+            <data>data for tag 193</data>
+        </plugin>
+        </model><model name="cereal_base_194">
+        <pose degrees="true">2.25 2.75 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_194</name>
             <static>true</static>
-            <pose degrees="true">6.25 0.25 0.44999999999999996 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_194</uid>
+            <data>data for tag 194</data>
+        </plugin>
+        </model><model name="cereal_base_195">
+        <pose degrees="true">2.75 2.75 1.95 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_195</name>
             <static>true</static>
-            <pose degrees="true">9.75 5.0 1.95 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_195</uid>
+            <data>data for tag 195</data>
+        </plugin>
+        </model><model name="cereal_base_196">
+        <pose degrees="true">4.25 2.75 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal1</uri>
             <name>cereal_196</name>
             <static>true</static>
-            <pose degrees="true">2.25 7.75 1.45 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_196</uid>
+            <data>data for tag 196</data>
+        </plugin>
+        </model><model name="cereal_base_197">
+        <pose degrees="true">7.25 0.75 1.45 0 0 180</pose>
+        <include>
             <uri>model://cereal2</uri>
             <name>cereal_197</name>
             <static>true</static>
-            <pose degrees="true">6.75 7.75 1.45 0 0 90</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_197</uid>
+            <data>data for tag 197</data>
+        </plugin>
+        </model><model name="cereal_base_198">
+        <pose degrees="true">7.25 0.25 1.95 0 0 180</pose>
+        <include>
             <uri>model://cereal3</uri>
             <name>cereal_198</name>
             <static>true</static>
-            <pose degrees="true">11.75 5.75 0.44999999999999996 0 0 180</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_198</uid>
+            <data>data for tag 198</data>
+        </plugin>
+        </model><model name="cereal_base_199">
+        <pose degrees="true">3.25 2.75 0.44999999999999996 0 0 90</pose>
+        <include>
             <uri>model://cereal4</uri>
             <name>cereal_199</name>
             <static>true</static>
-            <pose degrees="true">9.75 2.25 1.45 0 0 0</pose>
-        </include><include>
+        </include>
+        <plugin filename="librfidTag" name="RFIDTagPlugin">
+            <uid>tag_199</uid>
+            <data>data for tag 199</data>
+        </plugin>
+        </model><include>
     <uri>model://counter</uri>
     <name>counter</name>
     <static>true</static>
-    <pose degrees="true">11.5 1 0 0 0 0</pose>
+    <pose degrees="true">7 1 0 0 0 0</pose>
+    <!--pose degrees="true">11.5 1 0 0 0 0</pose-->
     </include>
   </model>
 </sdf>

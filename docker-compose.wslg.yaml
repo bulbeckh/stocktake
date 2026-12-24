@@ -1,0 +1,24 @@
+# WSLg-only Compose override for hardware-accelerated OpenGL through Mesa D3D12.
+#
+# Use with:
+#   docker compose -f docker-compose.yaml -f docker-compose.wslg.yaml up -d dev
+#
+# This assumes the image contains a Mesa D3D12 DRI driver (for Ubuntu, provided by
+# the libgl1-mesa-dri package). Do not use this file on a native Linux host.
+services:
+  dev:
+    devices:
+      - /dev/dxg:/dev/dxg
+
+    volumes:
+      - /usr/lib/wsl:/usr/lib/wsl:ro
+      - /mnt/wslg:/mnt/wslg:ro
+
+    environment:
+      DISPLAY: ${DISPLAY}
+      WAYLAND_DISPLAY: ${WAYLAND_DISPLAY}
+      XDG_RUNTIME_DIR: ${XDG_RUNTIME_DIR}
+      PULSE_SERVER: ${PULSE_SERVER}
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+      GALLIUM_DRIVER: d3d12
+      MESA_D3D12_DEFAULT_ADAPTER_NAME: NVIDIA

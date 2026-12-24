@@ -51,5 +51,12 @@ RUN curl -sL "https://github.com/stella-cv/FBoW_orb_vocab/raw/main/orb_vocab.fbo
 ## Remove repo - will be mounted during docker compose
 RUN rm -rf /tmp/deps /tmp/stella-vslam-ros2.patch
 
+# WSLg/D3D12 OpenGL support and renderer diagnostics. WSL-specific device and
+# library mounts are supplied by docker-compose.wslg.yaml, not this base image.
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgl1-mesa-dri \
+    mesa-utils \
+    && rm -rf /var/lib/apt/lists/*
+
 # Default shell
 CMD ["bash"]
