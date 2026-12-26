@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>stocktake_integration_tests</name>
+  <version>0.0.1</version>
+  <description>System-level launch and integration tests for Stocktake.</description>
+
+  <maintainer email="henrybulbeck@gmail.com">Henry Bulbeck</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <test_depend>stocktake_core</test_depend>
+  <test_depend>stocktake_orchestration</test_depend>
+  <test_depend>gazebo_rfid_plugin</test_depend>
+  <test_depend>explore_lite</test_depend>
+  <test_depend>explore_lite_msgs</test_depend>
+  <test_depend>nav2_amcl</test_depend>
+  <test_depend>nav2_bringup</test_depend>
+  <test_depend>nav2_common</test_depend>
+  <test_depend>nav2_lifecycle_manager</test_depend>
+  <test_depend>nav2_map_server</test_depend>
+  <test_depend>slam_toolbox</test_depend>
+  <test_depend>tf2_ros</test_depend>
+
+  <test_depend>launch_ros</test_depend>
+  <test_depend>launch_testing</test_depend>
+  <test_depend>launch_testing_ament_cmake</test_depend>
+  <test_depend>lifecycle_msgs</test_depend>
+  <test_depend>rclpy</test_depend>
+  <test_depend>python3-websocket</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
