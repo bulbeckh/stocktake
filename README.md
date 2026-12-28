@@ -97,9 +97,9 @@ ros2 launch explore_lite explore.launch.py
 ```
 
 #### Launch swagger node
-The swagger nodes requires us to be in the virtual env that contains the `nvidia-swagger` python package.
+The development container uses `/.venv` automatically; no virtual-environment
+activation is needed.
 ```bash
-source /.venv/bin/active
 ros2 run stocktake_nvidia_swagger server_node
 ```
 

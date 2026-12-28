@@ -12,6 +12,7 @@
 
   <test_depend>stocktake_core</test_depend>
   <test_depend>stocktake_orchestration</test_depend>
+  <test_depend>stocktake_nvidia_swagger</test_depend>
   <test_depend>gazebo_rfid_plugin</test_depend>
   <test_depend>explore_lite</test_depend>
   <test_depend>explore_lite_msgs</test_depend>

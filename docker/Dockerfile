@@ -9,7 +9,6 @@ RUN apt update && apt install -y \
     cmake \
     git \
     python3-pip \
-    python3-colcon-common-extensions \
     python3-rosdep \
     python3-vcstool \
     python3-venv \
@@ -25,6 +24,14 @@ RUN chmod +x /tmp/install-scripts/*.sh && \
     echo "/usr/local/lib" > /etc/ld.so.conf.d/local.conf && \
     ldconfig && \
     rm -rf /tmp/install-scripts
+
+# Keep the Python interpreter used to build and run local ROS Python packages
+# consistent with the environment containing NVIDIA SWAGGER.
+ENV VIRTUAL_ENV=/.venv
+ENV PATH=${VIRTUAL_ENV}/bin:${PATH}
+
+RUN python3 -c "import swagger; print(swagger.__file__)"
+RUN test "$(command -v colcon)" = "/.venv/bin/colcon"
 
 # Initialize rosdep
 RUN rosdep init || true

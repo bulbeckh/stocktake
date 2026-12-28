@@ -70,5 +70,6 @@ def generate_launch_description() -> LaunchDescription:
         Node(package="nav2_lifecycle_manager", executable="lifecycle_manager", name="lifecycle_manager_slam", parameters=[{"use_sim_time": True, "autostart": True, "node_names": ["map_saver"]}], output="screen"),
         navigation,
         exploration,
+        Node(package="stocktake_nvidia_swagger", executable="server_node", name="swagger_graph_server", output="screen"),
         Node(package="stocktake_orchestration", executable="stocktake_orchestration", name="orchestration_node", parameters=[{"use_sim_time": True, "host": "127.0.0.1", "port": TEST_WEBSOCKET_PORT}], output="screen"),
     ])

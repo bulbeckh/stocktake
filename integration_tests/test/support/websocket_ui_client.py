@@ -87,6 +87,11 @@ class WebSocketUiClient:
             )
         )
 
+    def list_maps(self) -> Message:
+        """Return the response to the public ``list_maps`` command."""
+        self.send_command("list_maps")
+        return self.wait_for(lambda message: message.get("type") == "maps_list")
+
     def wait_for_state(
         self, state: str, paused: bool | None = None, timeout_seconds: float | None = None
     ) -> Message:

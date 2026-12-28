@@ -9,7 +9,7 @@ if(BUILD_TESTING)
   # containing directory to sys.path.  Expose test/support as the `support`
   # package for the launch test.
   add_launch_test(test/test_lidar_mapping.launch.py
-    TIMEOUT 720
+    TIMEOUT 900
     APPEND_ENV "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/test")
 endif()
 

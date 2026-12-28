@@ -14,6 +14,8 @@ from lifecycle_msgs.srv import GetState
 import rclpy
 from rclpy.action import ActionClient
 
+from stocktake_nvidia_swagger_msgs.srv import GenerateWaypointGraph
+
 from support.websocket_ui_client import WebSocketUiClient
 
 
@@ -29,6 +31,7 @@ class TestLidarMapping(unittest.TestCase):
     startup_timeout_seconds = 60.0
     command_timeout_seconds = 15.0
     mapping_completion_timeout_seconds = 600.0
+    route_construction_timeout_seconds = 180.0
     websocket_url = "ws://127.0.0.1:19002/ws"
 
     @classmethod
@@ -70,6 +73,15 @@ class TestLidarMapping(unittest.TestCase):
             self._wait_until("the /explore action server", explore_client.server_is_ready)
         finally:
             explore_client.destroy()
+        waypoint_graph_client = self.probe.create_client(
+            GenerateWaypointGraph, "/generate_waypoint_graph"
+        )
+        try:
+            self._wait_until(
+                "the /generate_waypoint_graph service", waypoint_graph_client.service_is_ready
+            )
+        finally:
+            self.probe.destroy_client(waypoint_graph_client)
         self._wait_until("slam_toolbox to become active", lambda: self._lifecycle_state("/slam_toolbox") == State.PRIMARY_STATE_ACTIVE)
         self._wait_until("amcl to become inactive for mapping", lambda: self._lifecycle_state("/amcl") == State.PRIMARY_STATE_INACTIVE)
 
@@ -91,5 +103,16 @@ class TestLidarMapping(unittest.TestCase):
                 self.mapping_completion_timeout_seconds
             )
             self.assertEqual("CONSTRUCTING_ROUTE", completion_state["state"])
+            route_completion_state = ui.wait_for_state(
+                "IDLE", paused=False, timeout_seconds=self.route_construction_timeout_seconds
+            )
+            self.assertEqual("IDLE", route_completion_state["state"])
+            map_id = route_completion_state["map_id"]
+            self.assertTrue(map_id)
+            maps = ui.list_maps()
+            active_map = next((item for item in maps["maps"] if item["id"] == map_id), None)
+            self.assertIsNotNone(active_map, f"completed map {map_id!r} was not listed")
+            self.assertTrue(active_map["has_map"])
+            self.assertTrue(active_map["has_graph"])
         finally:
             ui.close()
