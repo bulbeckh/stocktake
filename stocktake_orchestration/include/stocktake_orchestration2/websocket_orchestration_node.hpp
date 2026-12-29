@@ -241,8 +241,8 @@ private:
   /* @brief Find closest node (euclidean distance) based on world position. Called at start of navigation phase */
   const StoredWaypointNode * find_closest_node(double world_x, double world_y) const;
 
-  /* @brief Like 'find_closest_node' but checking visited_navigation_node_ids_ for unvisited nodes */
-  const StoredWaypointNode * find_closest_unvisited_node(double world_x, double world_y, const std::unordered_set<uint32_t> & visited_node_ids) const;
+  /* @brief Prefer untried waypoints, then retry deferred waypoints once. */
+  const StoredWaypointNode * find_next_navigation_node() const;
 
   /* @brief Call NavigateToPose service */
   void send_navigation_goal_to_node(const StoredWaypointNode & node);
@@ -380,6 +380,8 @@ private:
 
   // Navigation phase objects
   std::unordered_set<uint32_t> visited_navigation_node_ids_;
+  std::unordered_set<uint32_t> deferred_navigation_node_ids_;
+  std::unordered_set<uint32_t> failed_navigation_node_ids_;
   std::vector<RFIDTagObservation> rfid_scan_observations_;
   std::size_t rfid_scan_count_;
   double navigation_current_world_x_;

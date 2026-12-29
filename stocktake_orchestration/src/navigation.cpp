@@ -4,6 +4,7 @@
 #include <cmath>
 #include <cstdint>
 #include <unordered_map>
+#include <utility>
 
 #include <boost/asio/post.hpp>
 
@@ -96,19 +97,17 @@ void WebsocketOrchestrationNode::continue_navigation_workflow()
     return;
   }
 
-  if (visited_navigation_node_ids_.size() >= stored_waypoint_graph_.nodes_by_id.size()) {
-    RCLCPP_INFO(get_logger(), "All waypoint nodes have been visited");
-    log_rfid_scan_summary();
-    mark_navigation_complete(true);
-    return;
-  }
-
-  const auto * next_node = find_closest_unvisited_node(
-    navigation_current_world_x_, navigation_current_world_y_, visited_navigation_node_ids_);
-
+  const auto * next_node = find_next_navigation_node();
   if (next_node == nullptr) {
-    RCLCPP_WARN(get_logger(), "Failed to find an unvisited node during greedy navigation");
-    mark_navigation_complete(false, "Failed to find an unvisited waypoint node.");
+    log_rfid_scan_summary();
+    if (!failed_navigation_node_ids_.empty()) {
+      mark_navigation_complete(
+        false, "Navigation aborted twice for " +
+        std::to_string(failed_navigation_node_ids_.size()) + " waypoint(s).");
+      return;
+    }
+    RCLCPP_INFO(get_logger(), "All waypoint nodes have been visited");
+    mark_navigation_complete(true);
     return;
   }
 
@@ -179,26 +178,39 @@ void WebsocketOrchestrationNode::handle_navigation_goal_result(
   const StoredWaypointNode & node,
   const NavigateToPoseGoalHandle::WrappedResult & result)
 {
+  if (result.code == rclcpp_action::ResultCode::SUCCEEDED ||
+    result.code == rclcpp_action::ResultCode::ABORTED)
+  {
+    // An aborted goal may have moved the robot partway to the waypoint.
+    geometry_msgs::msg::TransformStamped current_transform;
+    if (lookup_robot_transform_in_map(current_transform)) {
+      navigation_current_world_x_ = current_transform.transform.translation.x;
+      navigation_current_world_y_ = current_transform.transform.translation.y;
+    } else if (result.code == rclcpp_action::ResultCode::SUCCEEDED) {
+      navigation_current_world_x_ = node.world_x;
+      navigation_current_world_y_ = node.world_y;
+    }
+  }
+
   switch (result.code) {
     case rclcpp_action::ResultCode::SUCCEEDED: {
         RCLCPP_INFO(get_logger(), "NavigateToPose succeeded for node_id=%u", node.id);
         visited_navigation_node_ids_.insert(node.id);
 
-        geometry_msgs::msg::TransformStamped current_transform;
-        if (lookup_robot_transform_in_map(current_transform)) {
-          navigation_current_world_x_ = current_transform.transform.translation.x;
-          navigation_current_world_y_ = current_transform.transform.translation.y;
-        } else {
-          navigation_current_world_x_ = node.world_x;
-          navigation_current_world_y_ = node.world_y;
-        }
-
+        deferred_navigation_node_ids_.erase(node.id);
         request_rfid_scan_at_node(node);
         return;
       }
     case rclcpp_action::ResultCode::ABORTED:
-      RCLCPP_ERROR(get_logger(), "NavigateToPose aborted for node_id=%u", node.id);
-      break;
+      if (deferred_navigation_node_ids_.erase(node.id)) {
+        failed_navigation_node_ids_.insert(node.id);
+        RCLCPP_ERROR(get_logger(), "NavigateToPose aborted on retry for node_id=%u", node.id);
+      } else {
+        deferred_navigation_node_ids_.insert(node.id);
+        RCLCPP_WARN(get_logger(), "Deferring aborted waypoint node_id=%u for one retry", node.id);
+      }
+      continue_navigation_workflow();
+      return;
     case rclcpp_action::ResultCode::CANCELED:
       RCLCPP_ERROR(get_logger(), "NavigateToPose canceled for node_id=%u", node.id);
       break;
@@ -342,24 +354,25 @@ const StoredWaypointNode * WebsocketOrchestrationNode::find_closest_node(
   return closest_node;
 }
 
-const StoredWaypointNode * WebsocketOrchestrationNode::find_closest_unvisited_node(
-  double world_x, double world_y, const std::unordered_set<uint32_t> & visited_node_ids) const
+const StoredWaypointNode * WebsocketOrchestrationNode::find_next_navigation_node() const
 {
   const StoredWaypointNode * closest_node = nullptr;
-  double closest_distance = 0.0;
+  std::pair<bool, double> best_priority;
 
   for (const auto & [node_id, node] : stored_waypoint_graph_.nodes_by_id) {
-    if (visited_node_ids.find(node_id) != visited_node_ids.end()) {
+    if (visited_navigation_node_ids_.count(node_id) || failed_navigation_node_ids_.count(node_id)) {
       continue;
     }
 
-    const double dx = node.world_x - world_x;
-    const double dy = node.world_y - world_y;
-    const double distance = std::hypot(dx, dy);
+    const double dx = node.world_x - navigation_current_world_x_;
+    const double dy = node.world_y - navigation_current_world_y_;
+    // Prefer untried waypoints first, then compare distances within each group.
+    const bool deferred = deferred_navigation_node_ids_.count(node_id) != 0;
+    const auto priority = std::make_pair(deferred, std::hypot(dx, dy));
 
-    if (closest_node == nullptr || distance < closest_distance) {
+    if (closest_node == nullptr || priority < best_priority) {
       closest_node = &node;
-      closest_distance = distance;
+      best_priority = priority;
     }
   }
 

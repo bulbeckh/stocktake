@@ -1,4 +1,4 @@
-"""Headless RGBD exploration through the handoff to route construction."""
+"""End-to-end RGBD mapping, route construction, and stocktake launch test."""
 
 from pathlib import Path
 
@@ -62,4 +62,6 @@ class TestRgbdMapping(MappingTestCase):
         )
 
     def test_rgbd_mapping(self):
-        self._start_and_complete_mapping()
+        ui = self._start_and_complete_mapping()
+        self._wait_for_route_construction(ui)
+        self._run_and_verify_stocktake(ui)

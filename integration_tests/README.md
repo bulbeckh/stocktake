@@ -8,8 +8,15 @@ and route through the public WebSocket API, then performs stocktake using the
 resulting real waypoint graph and RFID scanner service.
 
 The `rgbd_mapping` scenario runs Stella VSLAM and OctoMap headlessly. It
-checks the projected occupancy grid and localisation, starts mapping through
-the same WebSocket API and stops at the transition to `CONSTRUCTING_ROUTE`.
+checks the projected occupancy grid and localisation, then starts mapping
+through the same WebSocket API. It waits for `CONSTRUCTING_ROUTE` to finish
+and the system to return to `IDLE`, then verifies that `list_maps` reports
+both a saved map and a waypoint graph for the active map ID.
+
+Both scenarios send `start_stocktake` over the same WebSocket connection
+used for mapping. They check that the system enters `NAVIGATING`, visits
+every waypoint, records at least one RFID scan and detects at least one tag.
+The stocktake must succeed and the system must return to unpaused `IDLE`.
 The two simulations run serially.
 
 `test/support/websocket_ui_client.py` is a real test client for orchestration;

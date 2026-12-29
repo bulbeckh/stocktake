@@ -12,7 +12,7 @@ if(BUILD_TESTING)
     TIMEOUT 1800
     APPEND_ENV "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/test")
   add_launch_test(test/test_rgbd_mapping.launch.py
-    TIMEOUT 900
+    TIMEOUT 1800
     APPEND_ENV "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/test")
   set_tests_properties(test_test_lidar_stocktake.launch.py test_test_rgbd_mapping.launch.py
     PROPERTIES RUN_SERIAL TRUE)

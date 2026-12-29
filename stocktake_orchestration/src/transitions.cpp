@@ -11,6 +11,8 @@ void WebsocketOrchestrationNode::on_enter_navigating_from_idle()
     get_logger(),
     "Starting NAVIGATING workflow with stored waypoint graph");
   visited_navigation_node_ids_.clear();
+  deferred_navigation_node_ids_.clear();
+  failed_navigation_node_ids_.clear();
   rfid_scan_observations_.clear();
   rfid_scan_count_ = 0;
   if (!prepare_navigation_lifecycle()) {
