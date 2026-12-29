@@ -24,9 +24,8 @@ def generate_launch_description() -> LaunchDescription:
         description='robot_type: lidar, rgbd, stereo, mono'
     )
 
-    ## Octomap nodes
-    #TODO Don't use absolute paths for the config file. Issue is that config/ directory is not in any package
-    # but rather in the wider stocktake repo root directory. Probably need to move each to a package
+    declare_use_rviz_cmd = DeclareLaunchArgument('use_rviz', default_value='false')
+
     stella_vslam_cmd = Node(
             package='stella_vslam_ros',
             executable='run_slam',
@@ -36,15 +35,16 @@ def generate_launch_description() -> LaunchDescription:
                 '-v',
                 '/tmp/orb_vocab.fbow',
                 '-c',
-                ## TODO Make this configurable based on the robot_type (rgbd, stereo, and mono should all have different yamls)
-                '/workspaces/stocktake-alt/src/stocktake/stocktake_core/config/gz_camera_rgbd.yaml'
+                os.path.join(stocktake_core_dir, 'config', 'gz_camera_rgbd.yaml'),
+                '--viewer', 'iridescence_viewer',
             ],
             parameters=[{
                 'publish_tf': True,
                 #'camera_frame': 'store_layout/robotmodel/camera_front/camera',
                 'camera_frame': 'optical_camera_frame',
                 'use_sim_time': True,
-                'transform_tolerance': 1.0
+                # Allow for the lag between RGBD capture and pose estimation.
+                'transform_tolerance': 1.5
             }],
     )
 
@@ -64,13 +64,17 @@ def generate_launch_description() -> LaunchDescription:
             parameters=[{
                 'occupancy_max_z': 1.0,
                 'occupancy_min_z': -1.0,
+                # The forward camera's first cloud starts ahead of the robot.
+                'min_x_size': 8.0,
+                'min_y_size': 8.0,
                 'base_frame_id': 'robot_base',
+                'use_sim_time': True,
             }],
     )
 
     # TODO Either fix the LD_PRELOAD workaround (via patch) or retrieve lib directory differentely
     octomap_rviz_cmd = Node(
-            condition=UnlessCondition(PythonExpression(["'", LaunchConfiguration('robot_type'), "' == 'lidar' "])),
+            condition=IfCondition(LaunchConfiguration('use_rviz')),
             package='rviz2',
             executable='rviz2',
             name='rviz2',
@@ -84,6 +88,8 @@ def generate_launch_description() -> LaunchDescription:
     # Create the launch description and populate
     ld = LaunchDescription()
 
+    ld.add_action(declare_robot_type_cmd)
+    ld.add_action(declare_use_rviz_cmd)
     ld.add_action(stella_vslam_cmd)
     ld.add_action(octomap_node_cmd)
     ld.add_action(octomap_rviz_cmd)

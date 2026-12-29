@@ -1,13 +1,15 @@
 ### Launchfile for simulation start
 
 import os
+import tempfile
+from pathlib import Path
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import (DeclareLaunchArgument, ExecuteProcess, IncludeLaunchDescription,
                             OpaqueFunction, RegisterEventHandler)
 from launch.conditions import IfCondition, UnlessCondition
-from launch.event_handlers import OnShutdown
+from launch.event_handlers import OnProcessExit, OnShutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration, PythonExpression
 from launch_ros.actions import Node
@@ -75,19 +77,27 @@ def generate_launch_description() -> LaunchDescription:
         description='Set to true to publish map -> odom transform using gazebo world pose rather than through a slam node (lidar or vslam). Used for testing/debug.'
     )
 
-    ## TODO Add launch-time procedural generation of world file (based on seed)
+    # Each run gets its own world, including the generated robot and RFID layout.
+    world_dir = tempfile.TemporaryDirectory(prefix='stocktake-world-')
+    os.mkdir(os.path.join(world_dir.name, 'generate'))
+    world_file = Path(world_dir.name) / 'default.sdf'
+    generated_store = Path(world_dir.name) / 'generate' / 'out_generated.sdf'
+    # Gazebo searches GZ_SIM_RESOURCE_PATH before resolving a relative include.
+    template = (Path(stocktake_core_dir) / 'worlds' / 'default.sdf').read_text()
+    world_file.write_text(template.replace('file://generate/out_generated.sdf', generated_store.as_uri()))
     generate_world_cmd = ExecuteProcess(
         cmd=['python3',
              os.path.join(stocktake_core_dir, 'worlds', 'generate', 'generate_store.py'),
              LaunchConfiguration('robot_type'),
-             os.path.join(stocktake_core_dir, 'worlds', 'generate', 'out_generated.sdf'),
+             str(generated_store),
              'randomseed',
         ],
+        cwd=world_dir.name,
         output='screen'
     )
 
     gazebo_server = ExecuteProcess(
-        cmd=['gz', 'sim', '-v4', '-r', '-s', os.path.join(stocktake_core_dir, 'worlds', 'default.sdf')],
+        cmd=['gz', 'sim', '-v4', '-r', '-s', str(world_file)],
         output='screen',
     )
 
@@ -371,7 +381,13 @@ def generate_launch_description() -> LaunchDescription:
     ld.add_action(declare_use_client_cmd)
     ld.add_action(declare_bypass_slam_cmd)
 
-    ld.add_action(gazebo_server)
+    def start_gazebo(event, context):
+        if event.returncode != 0:
+            raise RuntimeError('Failed to generate the Gazebo world')
+        return [gazebo_server]
+
+    ld.add_action(RegisterEventHandler(OnShutdown(on_shutdown=lambda event, context: world_dir.cleanup())))
+    ld.add_action(RegisterEventHandler(OnProcessExit(target_action=generate_world_cmd, on_exit=start_gazebo)))
     ld.add_action(gazebo_client)
     ld.add_action(generate_world_cmd)
 

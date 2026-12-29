@@ -126,8 +126,12 @@ def navigation_opaque_function(context, stocktake_core_dir, bringup_dir, *args, 
                 name='orchestration_node',
                 output='screen',
                 parameters=[
-                    ## NOTE Not necessary ?
-                    {'use_sim_time': LaunchConfiguration('use_sim_time')}
+                    {
+                        'use_sim_time': LaunchConfiguration('use_sim_time'),
+                        'host': os.environ.get('STOCKTAKE_WEBSOCKET_HOST', '127.0.0.1'),
+                        'slam_toolbox_lifecycle_node': '/slam_toolbox' if robot_type == 'lidar' else '',
+                        'amcl_lifecycle_node': '/amcl' if robot_type == 'lidar' else '',
+                    }
                 ],
     )
 

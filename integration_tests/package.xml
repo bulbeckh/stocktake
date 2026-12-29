@@ -21,7 +21,10 @@
   <test_depend>nav2_common</test_depend>
   <test_depend>nav2_lifecycle_manager</test_depend>
   <test_depend>nav2_map_server</test_depend>
+  <test_depend>nav_msgs</test_depend>
+  <test_depend>octomap_server</test_depend>
   <test_depend>slam_toolbox</test_depend>
+  <test_depend>stella_vslam_ros</test_depend>
   <test_depend>tf2_ros</test_depend>
 
   <test_depend>launch_ros</test_depend>

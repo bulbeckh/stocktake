@@ -1660,7 +1660,7 @@
 </link>
 </model>
 <model name="cereal_base_0">
-        <pose degrees="true">3.0 2.25 0.9500000000000001 0 0 -90</pose>
+        <pose degrees="true">2.25 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_0</name>
@@ -1671,7 +1671,7 @@
             <data>data for tag 0</data>
         </plugin>
         </model><model name="cereal_base_1">
-        <pose degrees="true">0.25 4.5 1.95 0 0 0</pose>
+        <pose degrees="true">2.25 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_1</name>
@@ -1682,7 +1682,7 @@
             <data>data for tag 1</data>
         </plugin>
         </model><model name="cereal_base_2">
-        <pose degrees="true">2.25 2.75 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">3.75 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_2</name>
@@ -1693,7 +1693,7 @@
             <data>data for tag 2</data>
         </plugin>
         </model><model name="cereal_base_3">
-        <pose degrees="true">0.25 2.75 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">0.25 1.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_3</name>
@@ -1704,7 +1704,7 @@
             <data>data for tag 3</data>
         </plugin>
         </model><model name="cereal_base_4">
-        <pose degrees="true">2.75 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 0.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_4</name>
@@ -1715,7 +1715,7 @@
             <data>data for tag 4</data>
         </plugin>
         </model><model name="cereal_base_5">
-        <pose degrees="true">3.25 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">0.25 1.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_5</name>
@@ -1726,7 +1726,7 @@
             <data>data for tag 5</data>
         </plugin>
         </model><model name="cereal_base_6">
-        <pose degrees="true">0.25 0.25 1.45 0 0 0</pose>
+        <pose degrees="true">4.0 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_6</name>
@@ -1737,7 +1737,7 @@
             <data>data for tag 6</data>
         </plugin>
         </model><model name="cereal_base_7">
-        <pose degrees="true">4.25 2.75 1.45 0 0 90</pose>
+        <pose degrees="true">11.75 5.5 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_7</name>
@@ -1748,7 +1748,7 @@
             <data>data for tag 7</data>
         </plugin>
         </model><model name="cereal_base_8">
-        <pose degrees="true">0.25 2.75 1.45 0 0 0</pose>
+        <pose degrees="true">7.25 0.75 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_8</name>
@@ -1759,7 +1759,7 @@
             <data>data for tag 8</data>
         </plugin>
         </model><model name="cereal_base_9">
-        <pose degrees="true">2.75 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 3.75 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_9</name>
@@ -1770,7 +1770,7 @@
             <data>data for tag 9</data>
         </plugin>
         </model><model name="cereal_base_10">
-        <pose degrees="true">7.25 0.25 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">3.25 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_10</name>
@@ -1781,7 +1781,7 @@
             <data>data for tag 10</data>
         </plugin>
         </model><model name="cereal_base_11">
-        <pose degrees="true">4.0 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">1.25 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_11</name>
@@ -1792,7 +1792,7 @@
             <data>data for tag 11</data>
         </plugin>
         </model><model name="cereal_base_12">
-        <pose degrees="true">1.0 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">5.0 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_12</name>
@@ -1803,7 +1803,7 @@
             <data>data for tag 12</data>
         </plugin>
         </model><model name="cereal_base_13">
-        <pose degrees="true">4.0 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">0.25 2.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_13</name>
@@ -1814,7 +1814,7 @@
             <data>data for tag 13</data>
         </plugin>
         </model><model name="cereal_base_14">
-        <pose degrees="true">4.75 2.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 4.25 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_14</name>
@@ -1825,7 +1825,7 @@
             <data>data for tag 14</data>
         </plugin>
         </model><model name="cereal_base_15">
-        <pose degrees="true">3.25 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">4.0 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_15</name>
@@ -1836,7 +1836,7 @@
             <data>data for tag 15</data>
         </plugin>
         </model><model name="cereal_base_16">
-        <pose degrees="true">4.25 2.25 1.45 0 0 -90</pose>
+        <pose degrees="true">2.75 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_16</name>
@@ -1847,7 +1847,7 @@
             <data>data for tag 16</data>
         </plugin>
         </model><model name="cereal_base_17">
-        <pose degrees="true">2.25 2.75 1.45 0 0 180</pose>
+        <pose degrees="true">0.25 2.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_17</name>
@@ -1858,7 +1858,7 @@
             <data>data for tag 17</data>
         </plugin>
         </model><model name="cereal_base_18">
-        <pose degrees="true">4.75 2.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">0.25 1.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_18</name>
@@ -1869,7 +1869,7 @@
             <data>data for tag 18</data>
         </plugin>
         </model><model name="cereal_base_19">
-        <pose degrees="true">4.25 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">7.25 0.5 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_19</name>
@@ -1880,7 +1880,7 @@
             <data>data for tag 19</data>
         </plugin>
         </model><model name="cereal_base_20">
-        <pose degrees="true">0.25 4.25 1.95 0 0 0</pose>
+        <pose degrees="true">2.25 2.5 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_20</name>
@@ -1891,7 +1891,7 @@
             <data>data for tag 20</data>
         </plugin>
         </model><model name="cereal_base_21">
-        <pose degrees="true">7.25 0.75 1.45 0 0 180</pose>
+        <pose degrees="true">1.0 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_21</name>
@@ -1902,7 +1902,7 @@
             <data>data for tag 21</data>
         </plugin>
         </model><model name="cereal_base_22">
-        <pose degrees="true">1.75 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">4.25 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_22</name>
@@ -1913,7 +1913,7 @@
             <data>data for tag 22</data>
         </plugin>
         </model><model name="cereal_base_23">
-        <pose degrees="true">0.25 0.75 1.45 0 0 0</pose>
+        <pose degrees="true">4.25 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_23</name>
@@ -1924,7 +1924,7 @@
             <data>data for tag 23</data>
         </plugin>
         </model><model name="cereal_base_24">
-        <pose degrees="true">4.75 2.5 1.95 0 0 0</pose>
+        <pose degrees="true">5.25 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_24</name>
@@ -1935,7 +1935,7 @@
             <data>data for tag 24</data>
         </plugin>
         </model><model name="cereal_base_25">
-        <pose degrees="true">4.0 2.25 0.9500000000000001 0 0 -90</pose>
+        <pose degrees="true">5.25 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_25</name>
@@ -1946,7 +1946,7 @@
             <data>data for tag 25</data>
         </plugin>
         </model><model name="cereal_base_26">
-        <pose degrees="true">2.25 2.5 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">1.0 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_26</name>
@@ -1957,7 +1957,7 @@
             <data>data for tag 26</data>
         </plugin>
         </model><model name="cereal_base_27">
-        <pose degrees="true">3.0 2.25 1.45 0 0 -90</pose>
+        <pose degrees="true">2.25 2.25 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_27</name>
@@ -1968,7 +1968,7 @@
             <data>data for tag 27</data>
         </plugin>
         </model><model name="cereal_base_28">
-        <pose degrees="true">4.25 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">7.25 0.25 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_28</name>
@@ -1979,7 +1979,7 @@
             <data>data for tag 28</data>
         </plugin>
         </model><model name="cereal_base_29">
-        <pose degrees="true">0.25 0.5 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">3.75 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_29</name>
@@ -1990,7 +1990,7 @@
             <data>data for tag 29</data>
         </plugin>
         </model><model name="cereal_base_30">
-        <pose degrees="true">2.75 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">3.75 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_30</name>
@@ -2001,7 +2001,7 @@
             <data>data for tag 30</data>
         </plugin>
         </model><model name="cereal_base_31">
-        <pose degrees="true">4.75 2.75 1.95 0 0 0</pose>
+        <pose degrees="true">4.75 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_31</name>
@@ -2012,7 +2012,7 @@
             <data>data for tag 31</data>
         </plugin>
         </model><model name="cereal_base_32">
-        <pose degrees="true">3.75 2.25 1.45 0 0 -90</pose>
+        <pose degrees="true">2.25 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_32</name>
@@ -2023,7 +2023,7 @@
             <data>data for tag 32</data>
         </plugin>
         </model><model name="cereal_base_33">
-        <pose degrees="true">2.0 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">2.75 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_33</name>
@@ -2034,7 +2034,7 @@
             <data>data for tag 33</data>
         </plugin>
         </model><model name="cereal_base_34">
-        <pose degrees="true">3.25 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">2.75 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_34</name>
@@ -2045,7 +2045,7 @@
             <data>data for tag 34</data>
         </plugin>
         </model><model name="cereal_base_35">
-        <pose degrees="true">0.25 3.5 1.95 0 0 0</pose>
+        <pose degrees="true">4.0 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_35</name>
@@ -2056,7 +2056,7 @@
             <data>data for tag 35</data>
         </plugin>
         </model><model name="cereal_base_36">
-        <pose degrees="true">4.75 2.75 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">1.0 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_36</name>
@@ -2067,7 +2067,7 @@
             <data>data for tag 36</data>
         </plugin>
         </model><model name="cereal_base_37">
-        <pose degrees="true">3.0 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">3.25 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_37</name>
@@ -2078,7 +2078,7 @@
             <data>data for tag 37</data>
         </plugin>
         </model><model name="cereal_base_38">
-        <pose degrees="true">5.25 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">0.25 1.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_38</name>
@@ -2089,7 +2089,7 @@
             <data>data for tag 38</data>
         </plugin>
         </model><model name="cereal_base_39">
-        <pose degrees="true">4.0 2.75 1.45 0 0 90</pose>
+        <pose degrees="true">1.75 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_39</name>
@@ -2100,7 +2100,7 @@
             <data>data for tag 39</data>
         </plugin>
         </model><model name="cereal_base_40">
-        <pose degrees="true">0.25 3.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 2.75 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_40</name>
@@ -2111,7 +2111,7 @@
             <data>data for tag 40</data>
         </plugin>
         </model><model name="cereal_base_41">
-        <pose degrees="true">4.25 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">0.25 3.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_41</name>
@@ -2122,7 +2122,7 @@
             <data>data for tag 41</data>
         </plugin>
         </model><model name="cereal_base_42">
-        <pose degrees="true">0.25 4.5 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">0.25 2.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_42</name>
@@ -2133,7 +2133,7 @@
             <data>data for tag 42</data>
         </plugin>
         </model><model name="cereal_base_43">
-        <pose degrees="true">0.25 4.5 1.45 0 0 0</pose>
+        <pose degrees="true">3.0 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_43</name>
@@ -2144,7 +2144,7 @@
             <data>data for tag 43</data>
         </plugin>
         </model><model name="cereal_base_44">
-        <pose degrees="true">7.25 0.25 1.45 0 0 180</pose>
+        <pose degrees="true">4.75 2.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_44</name>
@@ -2155,7 +2155,7 @@
             <data>data for tag 44</data>
         </plugin>
         </model><model name="cereal_base_45">
-        <pose degrees="true">0.25 2.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">7.25 0.25 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_45</name>
@@ -2166,7 +2166,7 @@
             <data>data for tag 45</data>
         </plugin>
         </model><model name="cereal_base_46">
-        <pose degrees="true">0.25 0.25 1.95 0 0 0</pose>
+        <pose degrees="true">4.0 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_46</name>
@@ -2177,7 +2177,7 @@
             <data>data for tag 46</data>
         </plugin>
         </model><model name="cereal_base_47">
-        <pose degrees="true">3.75 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">3.25 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_47</name>
@@ -2188,7 +2188,7 @@
             <data>data for tag 47</data>
         </plugin>
         </model><model name="cereal_base_48">
-        <pose degrees="true">2.25 2.5 1.95 0 0 180</pose>
+        <pose degrees="true">3.25 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_48</name>
@@ -2199,7 +2199,7 @@
             <data>data for tag 48</data>
         </plugin>
         </model><model name="cereal_base_49">
-        <pose degrees="true">0.25 2.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">4.0 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_49</name>
@@ -2210,7 +2210,7 @@
             <data>data for tag 49</data>
         </plugin>
         </model><model name="cereal_base_50">
-        <pose degrees="true">5.0 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">11.75 5.5 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_50</name>
@@ -2221,7 +2221,7 @@
             <data>data for tag 50</data>
         </plugin>
         </model><model name="cereal_base_51">
-        <pose degrees="true">2.25 2.25 1.45 0 0 180</pose>
+        <pose degrees="true">4.0 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_51</name>
@@ -2232,7 +2232,7 @@
             <data>data for tag 51</data>
         </plugin>
         </model><model name="cereal_base_52">
-        <pose degrees="true">0.25 3.25 1.95 0 0 0</pose>
+        <pose degrees="true">0.25 4.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_52</name>
@@ -2243,7 +2243,7 @@
             <data>data for tag 52</data>
         </plugin>
         </model><model name="cereal_base_53">
-        <pose degrees="true">0.25 4.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">4.25 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_53</name>
@@ -2254,7 +2254,7 @@
             <data>data for tag 53</data>
         </plugin>
         </model><model name="cereal_base_54">
-        <pose degrees="true">3.0 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">4.25 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_54</name>
@@ -2265,7 +2265,7 @@
             <data>data for tag 54</data>
         </plugin>
         </model><model name="cereal_base_55">
-        <pose degrees="true">0.25 0.5 1.45 0 0 0</pose>
+        <pose degrees="true">2.25 2.5 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_55</name>
@@ -2276,7 +2276,7 @@
             <data>data for tag 55</data>
         </plugin>
         </model><model name="cereal_base_56">
-        <pose degrees="true">11.75 5.75 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">7.25 0.75 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_56</name>
@@ -2287,7 +2287,7 @@
             <data>data for tag 56</data>
         </plugin>
         </model><model name="cereal_base_57">
-        <pose degrees="true">3.0 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">7.25 0.5 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_57</name>
@@ -2298,7 +2298,7 @@
             <data>data for tag 57</data>
         </plugin>
         </model><model name="cereal_base_58">
-        <pose degrees="true">2.75 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 3.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_58</name>
@@ -2309,7 +2309,7 @@
             <data>data for tag 58</data>
         </plugin>
         </model><model name="cereal_base_59">
-        <pose degrees="true">0.25 0.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">4.75 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_59</name>
@@ -2320,7 +2320,7 @@
             <data>data for tag 59</data>
         </plugin>
         </model><model name="cereal_base_60">
-        <pose degrees="true">2.25 2.25 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">7.25 0.5 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_60</name>
@@ -2331,7 +2331,7 @@
             <data>data for tag 60</data>
         </plugin>
         </model><model name="cereal_base_61">
-        <pose degrees="true">4.75 2.75 1.45 0 0 0</pose>
+        <pose degrees="true">0.25 2.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_61</name>
@@ -2342,7 +2342,7 @@
             <data>data for tag 61</data>
         </plugin>
         </model><model name="cereal_base_62">
-        <pose degrees="true">0.25 4.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">1.0 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_62</name>
@@ -2353,7 +2353,7 @@
             <data>data for tag 62</data>
         </plugin>
         </model><model name="cereal_base_63">
-        <pose degrees="true">0.75 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">4.0 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_63</name>
@@ -2364,7 +2364,7 @@
             <data>data for tag 63</data>
         </plugin>
         </model><model name="cereal_base_64">
-        <pose degrees="true">3.75 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">3.75 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_64</name>
@@ -2375,7 +2375,7 @@
             <data>data for tag 64</data>
         </plugin>
         </model><model name="cereal_base_65">
-        <pose degrees="true">0.25 1.5 1.45 0 0 0</pose>
+        <pose degrees="true">3.0 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_65</name>
@@ -2386,7 +2386,7 @@
             <data>data for tag 65</data>
         </plugin>
         </model><model name="cereal_base_66">
-        <pose degrees="true">0.25 2.25 1.45 0 0 0</pose>
+        <pose degrees="true">0.25 1.25 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_66</name>
@@ -2397,7 +2397,7 @@
             <data>data for tag 66</data>
         </plugin>
         </model><model name="cereal_base_67">
-        <pose degrees="true">3.75 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">0.25 1.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_67</name>
@@ -2408,7 +2408,7 @@
             <data>data for tag 67</data>
         </plugin>
         </model><model name="cereal_base_68">
-        <pose degrees="true">5.25 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 3.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_68</name>
@@ -2419,7 +2419,7 @@
             <data>data for tag 68</data>
         </plugin>
         </model><model name="cereal_base_69">
-        <pose degrees="true">0.75 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">4.0 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_69</name>
@@ -2430,7 +2430,7 @@
             <data>data for tag 69</data>
         </plugin>
         </model><model name="cereal_base_70">
-        <pose degrees="true">4.0 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">4.75 2.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_70</name>
@@ -2441,7 +2441,7 @@
             <data>data for tag 70</data>
         </plugin>
         </model><model name="cereal_base_71">
-        <pose degrees="true">0.25 1.75 1.95 0 0 0</pose>
+        <pose degrees="true">0.25 3.25 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_71</name>
@@ -2452,7 +2452,7 @@
             <data>data for tag 71</data>
         </plugin>
         </model><model name="cereal_base_72">
-        <pose degrees="true">4.25 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">3.75 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_72</name>
@@ -2463,7 +2463,7 @@
             <data>data for tag 72</data>
         </plugin>
         </model><model name="cereal_base_73">
-        <pose degrees="true">2.25 2.75 1.95 0 0 180</pose>
+        <pose degrees="true">4.75 2.75 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_73</name>
@@ -2474,7 +2474,7 @@
             <data>data for tag 73</data>
         </plugin>
         </model><model name="cereal_base_74">
-        <pose degrees="true">3.25 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 1.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_74</name>
@@ -2485,7 +2485,7 @@
             <data>data for tag 74</data>
         </plugin>
         </model><model name="cereal_base_75">
-        <pose degrees="true">1.75 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 4.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_75</name>
@@ -2496,7 +2496,7 @@
             <data>data for tag 75</data>
         </plugin>
         </model><model name="cereal_base_76">
-        <pose degrees="true">3.75 2.25 0.9500000000000001 0 0 -90</pose>
+        <pose degrees="true">2.25 2.75 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_76</name>
@@ -2507,7 +2507,7 @@
             <data>data for tag 76</data>
         </plugin>
         </model><model name="cereal_base_77">
-        <pose degrees="true">2.25 2.25 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">4.25 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_77</name>
@@ -2518,7 +2518,7 @@
             <data>data for tag 77</data>
         </plugin>
         </model><model name="cereal_base_78">
-        <pose degrees="true">7.25 0.5 1.45 0 0 180</pose>
+        <pose degrees="true">0.75 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_78</name>
@@ -2529,7 +2529,7 @@
             <data>data for tag 78</data>
         </plugin>
         </model><model name="cereal_base_79">
-        <pose degrees="true">3.25 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 0.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_79</name>
@@ -2540,7 +2540,7 @@
             <data>data for tag 79</data>
         </plugin>
         </model><model name="cereal_base_80">
-        <pose degrees="true">3.25 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">4.75 2.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_80</name>
@@ -2551,7 +2551,7 @@
             <data>data for tag 80</data>
         </plugin>
         </model><model name="cereal_base_81">
-        <pose degrees="true">0.25 0.5 1.95 0 0 0</pose>
+        <pose degrees="true">5.0 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_81</name>
@@ -2562,7 +2562,7 @@
             <data>data for tag 81</data>
         </plugin>
         </model><model name="cereal_base_82">
-        <pose degrees="true">5.0 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">4.75 2.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_82</name>
@@ -2573,7 +2573,7 @@
             <data>data for tag 82</data>
         </plugin>
         </model><model name="cereal_base_83">
-        <pose degrees="true">0.75 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">1.75 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_83</name>
@@ -2584,7 +2584,7 @@
             <data>data for tag 83</data>
         </plugin>
         </model><model name="cereal_base_84">
-        <pose degrees="true">11.75 5.5 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">7.25 0.25 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_84</name>
@@ -2595,7 +2595,7 @@
             <data>data for tag 84</data>
         </plugin>
         </model><model name="cereal_base_85">
-        <pose degrees="true">4.25 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">0.25 4.75 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_85</name>
@@ -2606,7 +2606,7 @@
             <data>data for tag 85</data>
         </plugin>
         </model><model name="cereal_base_86">
-        <pose degrees="true">4.0 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">2.75 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_86</name>
@@ -2617,7 +2617,7 @@
             <data>data for tag 86</data>
         </plugin>
         </model><model name="cereal_base_87">
-        <pose degrees="true">11.75 5.25 1.95 0 0 180</pose>
+        <pose degrees="true">0.25 2.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_87</name>
@@ -2628,7 +2628,7 @@
             <data>data for tag 87</data>
         </plugin>
         </model><model name="cereal_base_88">
-        <pose degrees="true">0.25 1.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">3.25 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_88</name>
@@ -2639,7 +2639,7 @@
             <data>data for tag 88</data>
         </plugin>
         </model><model name="cereal_base_89">
-        <pose degrees="true">4.0 2.25 1.45 0 0 -90</pose>
+        <pose degrees="true">4.0 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_89</name>
@@ -2650,7 +2650,7 @@
             <data>data for tag 89</data>
         </plugin>
         </model><model name="cereal_base_90">
-        <pose degrees="true">0.75 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">2.0 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_90</name>
@@ -2661,7 +2661,7 @@
             <data>data for tag 90</data>
         </plugin>
         </model><model name="cereal_base_91">
-        <pose degrees="true">4.75 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">3.0 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_91</name>
@@ -2672,7 +2672,7 @@
             <data>data for tag 91</data>
         </plugin>
         </model><model name="cereal_base_92">
-        <pose degrees="true">0.25 2.75 1.95 0 0 0</pose>
+        <pose degrees="true">0.25 0.75 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_92</name>
@@ -2683,7 +2683,7 @@
             <data>data for tag 92</data>
         </plugin>
         </model><model name="cereal_base_93">
-        <pose degrees="true">0.25 1.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">4.25 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_93</name>
@@ -2694,7 +2694,7 @@
             <data>data for tag 93</data>
         </plugin>
         </model><model name="cereal_base_94">
-        <pose degrees="true">3.0 2.75 1.45 0 0 90</pose>
+        <pose degrees="true">0.25 0.75 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_94</name>
@@ -2705,7 +2705,7 @@
             <data>data for tag 94</data>
         </plugin>
         </model><model name="cereal_base_95">
-        <pose degrees="true">4.75 2.25 1.95 0 0 0</pose>
+        <pose degrees="true">5.0 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_95</name>
@@ -2716,7 +2716,7 @@
             <data>data for tag 95</data>
         </plugin>
         </model><model name="cereal_base_96">
-        <pose degrees="true">2.0 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">4.25 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_96</name>
@@ -2727,7 +2727,7 @@
             <data>data for tag 96</data>
         </plugin>
         </model><model name="cereal_base_97">
-        <pose degrees="true">0.25 1.25 1.45 0 0 0</pose>
+        <pose degrees="true">3.0 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_97</name>
@@ -2738,7 +2738,7 @@
             <data>data for tag 97</data>
         </plugin>
         </model><model name="cereal_base_98">
-        <pose degrees="true">2.75 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">4.75 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_98</name>
@@ -2749,7 +2749,7 @@
             <data>data for tag 98</data>
         </plugin>
         </model><model name="cereal_base_99">
-        <pose degrees="true">3.25 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">5.0 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_99</name>
@@ -2760,7 +2760,7 @@
             <data>data for tag 99</data>
         </plugin>
         </model><model name="cereal_base_100">
-        <pose degrees="true">0.25 3.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">4.25 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_100</name>
@@ -2771,7 +2771,7 @@
             <data>data for tag 100</data>
         </plugin>
         </model><model name="cereal_base_101">
-        <pose degrees="true">7.25 0.75 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">0.25 1.25 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_101</name>
@@ -2782,7 +2782,7 @@
             <data>data for tag 101</data>
         </plugin>
         </model><model name="cereal_base_102">
-        <pose degrees="true">0.25 4.75 1.45 0 0 0</pose>
+        <pose degrees="true">2.25 2.75 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_102</name>
@@ -2793,7 +2793,7 @@
             <data>data for tag 102</data>
         </plugin>
         </model><model name="cereal_base_103">
-        <pose degrees="true">4.25 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">4.75 2.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_103</name>
@@ -2804,7 +2804,7 @@
             <data>data for tag 103</data>
         </plugin>
         </model><model name="cereal_base_104">
-        <pose degrees="true">1.75 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">3.25 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_104</name>
@@ -2815,7 +2815,7 @@
             <data>data for tag 104</data>
         </plugin>
         </model><model name="cereal_base_105">
-        <pose degrees="true">3.75 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">2.75 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_105</name>
@@ -2826,7 +2826,7 @@
             <data>data for tag 105</data>
         </plugin>
         </model><model name="cereal_base_106">
-        <pose degrees="true">2.25 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 0.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_106</name>
@@ -2837,7 +2837,7 @@
             <data>data for tag 106</data>
         </plugin>
         </model><model name="cereal_base_107">
-        <pose degrees="true">0.25 1.25 1.95 0 0 0</pose>
+        <pose degrees="true">0.75 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_107</name>
@@ -2848,7 +2848,7 @@
             <data>data for tag 107</data>
         </plugin>
         </model><model name="cereal_base_108">
-        <pose degrees="true">3.75 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">7.25 0.5 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_108</name>
@@ -2859,7 +2859,7 @@
             <data>data for tag 108</data>
         </plugin>
         </model><model name="cereal_base_109">
-        <pose degrees="true">2.0 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 3.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_109</name>
@@ -2870,7 +2870,7 @@
             <data>data for tag 109</data>
         </plugin>
         </model><model name="cereal_base_110">
-        <pose degrees="true">0.25 4.75 1.95 0 0 0</pose>
+        <pose degrees="true">4.75 2.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_110</name>
@@ -2881,7 +2881,7 @@
             <data>data for tag 110</data>
         </plugin>
         </model><model name="cereal_base_111">
-        <pose degrees="true">3.0 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">2.25 2.5 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_111</name>
@@ -2892,7 +2892,7 @@
             <data>data for tag 111</data>
         </plugin>
         </model><model name="cereal_base_112">
-        <pose degrees="true">2.25 2.25 1.95 0 0 180</pose>
+        <pose degrees="true">4.25 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_112</name>
@@ -2903,7 +2903,7 @@
             <data>data for tag 112</data>
         </plugin>
         </model><model name="cereal_base_113">
-        <pose degrees="true">11.75 5.25 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">2.25 2.25 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_113</name>
@@ -2914,7 +2914,7 @@
             <data>data for tag 113</data>
         </plugin>
         </model><model name="cereal_base_114">
-        <pose degrees="true">2.75 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">0.25 0.25 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_114</name>
@@ -2925,7 +2925,7 @@
             <data>data for tag 114</data>
         </plugin>
         </model><model name="cereal_base_115">
-        <pose degrees="true">11.75 5.25 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">3.75 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_115</name>
@@ -2936,7 +2936,7 @@
             <data>data for tag 115</data>
         </plugin>
         </model><model name="cereal_base_116">
-        <pose degrees="true">2.25 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">3.0 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_116</name>
@@ -2947,7 +2947,7 @@
             <data>data for tag 116</data>
         </plugin>
         </model><model name="cereal_base_117">
-        <pose degrees="true">0.25 2.5 1.45 0 0 0</pose>
+        <pose degrees="true">0.25 4.25 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_117</name>
@@ -2958,7 +2958,7 @@
             <data>data for tag 117</data>
         </plugin>
         </model><model name="cereal_base_118">
-        <pose degrees="true">11.75 5.5 1.45 0 0 180</pose>
+        <pose degrees="true">11.75 5.75 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_118</name>
@@ -2969,7 +2969,7 @@
             <data>data for tag 118</data>
         </plugin>
         </model><model name="cereal_base_119">
-        <pose degrees="true">3.75 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">5.25 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_119</name>
@@ -2980,7 +2980,7 @@
             <data>data for tag 119</data>
         </plugin>
         </model><model name="cereal_base_120">
-        <pose degrees="true">0.25 1.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">4.25 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_120</name>
@@ -2991,7 +2991,7 @@
             <data>data for tag 120</data>
         </plugin>
         </model><model name="cereal_base_121">
-        <pose degrees="true">3.25 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">3.75 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_121</name>
@@ -3002,7 +3002,7 @@
             <data>data for tag 121</data>
         </plugin>
         </model><model name="cereal_base_122">
-        <pose degrees="true">11.75 5.5 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">0.25 2.75 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_122</name>
@@ -3013,7 +3013,7 @@
             <data>data for tag 122</data>
         </plugin>
         </model><model name="cereal_base_123">
-        <pose degrees="true">0.25 1.75 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">3.0 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_123</name>
@@ -3024,7 +3024,7 @@
             <data>data for tag 123</data>
         </plugin>
         </model><model name="cereal_base_124">
-        <pose degrees="true">2.75 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">2.25 2.5 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_124</name>
@@ -3035,7 +3035,7 @@
             <data>data for tag 124</data>
         </plugin>
         </model><model name="cereal_base_125">
-        <pose degrees="true">7.25 0.75 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">3.75 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_125</name>
@@ -3046,7 +3046,7 @@
             <data>data for tag 125</data>
         </plugin>
         </model><model name="cereal_base_126">
-        <pose degrees="true">7.25 0.75 1.95 0 0 180</pose>
+        <pose degrees="true">2.25 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_126</name>
@@ -3057,7 +3057,7 @@
             <data>data for tag 126</data>
         </plugin>
         </model><model name="cereal_base_127">
-        <pose degrees="true">4.25 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">2.75 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_127</name>
@@ -3068,7 +3068,7 @@
             <data>data for tag 127</data>
         </plugin>
         </model><model name="cereal_base_128">
-        <pose degrees="true">0.25 2.5 1.95 0 0 0</pose>
+        <pose degrees="true">2.25 2.75 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_128</name>
@@ -3079,7 +3079,7 @@
             <data>data for tag 128</data>
         </plugin>
         </model><model name="cereal_base_129">
-        <pose degrees="true">1.0 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">11.75 5.25 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_129</name>
@@ -3090,7 +3090,7 @@
             <data>data for tag 129</data>
         </plugin>
         </model><model name="cereal_base_130">
-        <pose degrees="true">2.25 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">7.25 0.75 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_130</name>
@@ -3101,7 +3101,7 @@
             <data>data for tag 130</data>
         </plugin>
         </model><model name="cereal_base_131">
-        <pose degrees="true">4.75 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">0.25 4.5 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_131</name>
@@ -3112,7 +3112,7 @@
             <data>data for tag 131</data>
         </plugin>
         </model><model name="cereal_base_132">
-        <pose degrees="true">0.25 2.5 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">11.75 5.75 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_132</name>
@@ -3123,7 +3123,7 @@
             <data>data for tag 132</data>
         </plugin>
         </model><model name="cereal_base_133">
-        <pose degrees="true">0.25 4.25 1.45 0 0 0</pose>
+        <pose degrees="true">0.25 1.75 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_133</name>
@@ -3134,7 +3134,7 @@
             <data>data for tag 133</data>
         </plugin>
         </model><model name="cereal_base_134">
-        <pose degrees="true">0.25 1.5 1.95 0 0 0</pose>
+        <pose degrees="true">2.75 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_134</name>
@@ -3145,7 +3145,7 @@
             <data>data for tag 134</data>
         </plugin>
         </model><model name="cereal_base_135">
-        <pose degrees="true">3.25 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">1.75 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_135</name>
@@ -3156,7 +3156,7 @@
             <data>data for tag 135</data>
         </plugin>
         </model><model name="cereal_base_136">
-        <pose degrees="true">0.25 2.25 1.95 0 0 0</pose>
+        <pose degrees="true">4.75 2.25 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_136</name>
@@ -3167,7 +3167,7 @@
             <data>data for tag 136</data>
         </plugin>
         </model><model name="cereal_base_137">
-        <pose degrees="true">2.75 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">0.25 0.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_137</name>
@@ -3178,7 +3178,7 @@
             <data>data for tag 137</data>
         </plugin>
         </model><model name="cereal_base_138">
-        <pose degrees="true">3.25 2.25 1.45 0 0 -90</pose>
+        <pose degrees="true">2.0 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_138</name>
@@ -3189,7 +3189,7 @@
             <data>data for tag 138</data>
         </plugin>
         </model><model name="cereal_base_139">
-        <pose degrees="true">3.75 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 1.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_139</name>
@@ -3200,7 +3200,7 @@
             <data>data for tag 139</data>
         </plugin>
         </model><model name="cereal_base_140">
-        <pose degrees="true">0.25 0.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">0.25 2.25 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_140</name>
@@ -3211,7 +3211,7 @@
             <data>data for tag 140</data>
         </plugin>
         </model><model name="cereal_base_141">
-        <pose degrees="true">0.25 4.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 2.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_141</name>
@@ -3222,7 +3222,7 @@
             <data>data for tag 141</data>
         </plugin>
         </model><model name="cereal_base_142">
-        <pose degrees="true">0.25 1.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">7.25 0.25 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_142</name>
@@ -3233,7 +3233,7 @@
             <data>data for tag 142</data>
         </plugin>
         </model><model name="cereal_base_143">
-        <pose degrees="true">3.0 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">4.75 2.75 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_143</name>
@@ -3244,7 +3244,7 @@
             <data>data for tag 143</data>
         </plugin>
         </model><model name="cereal_base_144">
-        <pose degrees="true">2.0 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">3.0 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_144</name>
@@ -3255,7 +3255,7 @@
             <data>data for tag 144</data>
         </plugin>
         </model><model name="cereal_base_145">
-        <pose degrees="true">11.75 5.75 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">11.75 5.25 0.9500000000000001 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_145</name>
@@ -3266,7 +3266,7 @@
             <data>data for tag 145</data>
         </plugin>
         </model><model name="cereal_base_146">
-        <pose degrees="true">3.75 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">3.25 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_146</name>
@@ -3277,7 +3277,7 @@
             <data>data for tag 146</data>
         </plugin>
         </model><model name="cereal_base_147">
-        <pose degrees="true">7.25 0.5 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">0.25 0.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_147</name>
@@ -3288,7 +3288,7 @@
             <data>data for tag 147</data>
         </plugin>
         </model><model name="cereal_base_148">
-        <pose degrees="true">2.75 2.75 1.45 0 0 90</pose>
+        <pose degrees="true">0.25 4.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_148</name>
@@ -3299,7 +3299,7 @@
             <data>data for tag 148</data>
         </plugin>
         </model><model name="cereal_base_149">
-        <pose degrees="true">7.25 0.25 0.9500000000000001 0 0 180</pose>
+        <pose degrees="true">2.0 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_149</name>
@@ -3310,7 +3310,7 @@
             <data>data for tag 149</data>
         </plugin>
         </model><model name="cereal_base_150">
-        <pose degrees="true">7.25 0.25 1.95 0 0 180</pose>
+        <pose degrees="true">2.25 2.75 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_150</name>
@@ -3321,7 +3321,7 @@
             <data>data for tag 150</data>
         </plugin>
         </model><model name="cereal_base_151">
-        <pose degrees="true">1.25 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">4.0 2.25 1.95 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_151</name>
@@ -3332,7 +3332,7 @@
             <data>data for tag 151</data>
         </plugin>
         </model><model name="cereal_base_152">
-        <pose degrees="true">11.75 5.75 1.45 0 0 180</pose>
+        <pose degrees="true">0.25 0.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_152</name>
@@ -3343,7 +3343,7 @@
             <data>data for tag 152</data>
         </plugin>
         </model><model name="cereal_base_153">
-        <pose degrees="true">0.25 3.5 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">3.75 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_153</name>
@@ -3354,7 +3354,7 @@
             <data>data for tag 153</data>
         </plugin>
         </model><model name="cereal_base_154">
-        <pose degrees="true">3.0 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">3.75 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_154</name>
@@ -3365,7 +3365,7 @@
             <data>data for tag 154</data>
         </plugin>
         </model><model name="cereal_base_155">
-        <pose degrees="true">3.25 2.75 1.45 0 0 90</pose>
+        <pose degrees="true">3.0 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_155</name>
@@ -3376,7 +3376,7 @@
             <data>data for tag 155</data>
         </plugin>
         </model><model name="cereal_base_156">
-        <pose degrees="true">4.25 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">4.25 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_156</name>
@@ -3387,7 +3387,7 @@
             <data>data for tag 156</data>
         </plugin>
         </model><model name="cereal_base_157">
-        <pose degrees="true">7.25 0.5 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">0.25 2.25 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_157</name>
@@ -3398,7 +3398,7 @@
             <data>data for tag 157</data>
         </plugin>
         </model><model name="cereal_base_158">
-        <pose degrees="true">0.25 1.75 1.45 0 0 0</pose>
+        <pose degrees="true">4.75 2.25 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_158</name>
@@ -3409,7 +3409,7 @@
             <data>data for tag 158</data>
         </plugin>
         </model><model name="cereal_base_159">
-        <pose degrees="true">0.25 3.75 1.45 0 0 0</pose>
+        <pose degrees="true">4.0 2.25 0.44999999999999996 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_159</name>
@@ -3420,7 +3420,7 @@
             <data>data for tag 159</data>
         </plugin>
         </model><model name="cereal_base_160">
-        <pose degrees="true">0.25 4.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">3.0 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_160</name>
@@ -3431,7 +3431,7 @@
             <data>data for tag 160</data>
         </plugin>
         </model><model name="cereal_base_161">
-        <pose degrees="true">5.25 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">2.25 2.25 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_161</name>
@@ -3442,7 +3442,7 @@
             <data>data for tag 161</data>
         </plugin>
         </model><model name="cereal_base_162">
-        <pose degrees="true">4.75 2.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 3.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_162</name>
@@ -3453,7 +3453,7 @@
             <data>data for tag 162</data>
         </plugin>
         </model><model name="cereal_base_163">
-        <pose degrees="true">0.25 3.5 1.45 0 0 0</pose>
+        <pose degrees="true">11.75 5.75 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_163</name>
@@ -3464,7 +3464,7 @@
             <data>data for tag 163</data>
         </plugin>
         </model><model name="cereal_base_164">
-        <pose degrees="true">2.25 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">2.75 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_164</name>
@@ -3475,7 +3475,7 @@
             <data>data for tag 164</data>
         </plugin>
         </model><model name="cereal_base_165">
-        <pose degrees="true">4.75 2.5 1.45 0 0 0</pose>
+        <pose degrees="true">3.0 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_165</name>
@@ -3486,7 +3486,7 @@
             <data>data for tag 165</data>
         </plugin>
         </model><model name="cereal_base_166">
-        <pose degrees="true">4.0 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">1.25 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_166</name>
@@ -3497,7 +3497,7 @@
             <data>data for tag 166</data>
         </plugin>
         </model><model name="cereal_base_167">
-        <pose degrees="true">7.25 0.5 1.95 0 0 180</pose>
+        <pose degrees="true">3.25 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_167</name>
@@ -3508,7 +3508,7 @@
             <data>data for tag 167</data>
         </plugin>
         </model><model name="cereal_base_168">
-        <pose degrees="true">0.25 3.25 1.45 0 0 0</pose>
+        <pose degrees="true">3.0 2.25 0.9500000000000001 0 0 -90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_168</name>
@@ -3519,7 +3519,7 @@
             <data>data for tag 168</data>
         </plugin>
         </model><model name="cereal_base_169">
-        <pose degrees="true">0.25 1.5 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">2.75 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_169</name>
@@ -3530,7 +3530,7 @@
             <data>data for tag 169</data>
         </plugin>
         </model><model name="cereal_base_170">
-        <pose degrees="true">0.25 0.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 3.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_170</name>
@@ -3541,7 +3541,7 @@
             <data>data for tag 170</data>
         </plugin>
         </model><model name="cereal_base_171">
-        <pose degrees="true">0.25 0.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">3.75 2.75 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_171</name>
@@ -3552,7 +3552,7 @@
             <data>data for tag 171</data>
         </plugin>
         </model><model name="cereal_base_172">
-        <pose degrees="true">5.25 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">3.25 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_172</name>
@@ -3563,7 +3563,7 @@
             <data>data for tag 172</data>
         </plugin>
         </model><model name="cereal_base_173">
-        <pose degrees="true">4.75 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">1.25 0.25 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_173</name>
@@ -3574,7 +3574,7 @@
             <data>data for tag 173</data>
         </plugin>
         </model><model name="cereal_base_174">
-        <pose degrees="true">3.0 2.75 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">7.25 0.75 1.45 0 0 180</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_174</name>
@@ -3585,7 +3585,7 @@
             <data>data for tag 174</data>
         </plugin>
         </model><model name="cereal_base_175">
-        <pose degrees="true">2.25 2.5 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">0.25 4.75 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_175</name>
@@ -3596,7 +3596,7 @@
             <data>data for tag 175</data>
         </plugin>
         </model><model name="cereal_base_176">
-        <pose degrees="true">0.25 2.5 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">1.25 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_176</name>
@@ -3607,7 +3607,7 @@
             <data>data for tag 176</data>
         </plugin>
         </model><model name="cereal_base_177">
-        <pose degrees="true">0.25 3.25 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">0.25 3.5 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_177</name>
@@ -3618,7 +3618,7 @@
             <data>data for tag 177</data>
         </plugin>
         </model><model name="cereal_base_178">
-        <pose degrees="true">4.25 2.75 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">3.75 2.75 1.95 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_178</name>
@@ -3629,7 +3629,7 @@
             <data>data for tag 178</data>
         </plugin>
         </model><model name="cereal_base_179">
-        <pose degrees="true">0.25 3.25 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 0.75 0.44999999999999996 0 0 0</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_179</name>
@@ -3640,7 +3640,7 @@
             <data>data for tag 179</data>
         </plugin>
         </model><model name="cereal_base_180">
-        <pose degrees="true">4.0 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">0.25 4.75 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_180</name>
@@ -3651,7 +3651,7 @@
             <data>data for tag 180</data>
         </plugin>
         </model><model name="cereal_base_181">
-        <pose degrees="true">1.25 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">0.25 0.25 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_181</name>
@@ -3662,7 +3662,7 @@
             <data>data for tag 181</data>
         </plugin>
         </model><model name="cereal_base_182">
-        <pose degrees="true">0.25 2.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">0.25 4.25 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_182</name>
@@ -3673,7 +3673,7 @@
             <data>data for tag 182</data>
         </plugin>
         </model><model name="cereal_base_183">
-        <pose degrees="true">4.75 0.25 0.44999999999999996 0 0 90</pose>
+        <pose degrees="true">3.25 2.75 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_183</name>
@@ -3684,7 +3684,7 @@
             <data>data for tag 183</data>
         </plugin>
         </model><model name="cereal_base_184">
-        <pose degrees="true">3.75 2.25 0.44999999999999996 0 0 -90</pose>
+        <pose degrees="true">0.25 4.75 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_184</name>
@@ -3695,7 +3695,7 @@
             <data>data for tag 184</data>
         </plugin>
         </model><model name="cereal_base_185">
-        <pose degrees="true">2.25 2.75 0.44999999999999996 0 0 180</pose>
+        <pose degrees="true">4.25 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_185</name>
@@ -3706,7 +3706,7 @@
             <data>data for tag 185</data>
         </plugin>
         </model><model name="cereal_base_186">
-        <pose degrees="true">4.0 0.25 0.9500000000000001 0 0 90</pose>
+        <pose degrees="true">0.25 0.5 1.95 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_186</name>
@@ -3717,7 +3717,7 @@
             <data>data for tag 186</data>
         </plugin>
         </model><model name="cereal_base_187">
-        <pose degrees="true">0.25 0.75 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">11.75 5.25 0.44999999999999996 0 0 180</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_187</name>
@@ -3728,7 +3728,7 @@
             <data>data for tag 187</data>
         </plugin>
         </model><model name="cereal_base_188">
-        <pose degrees="true">0.25 4.75 0.44999999999999996 0 0 0</pose>
+        <pose degrees="true">3.25 2.75 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_188</name>
@@ -3739,7 +3739,7 @@
             <data>data for tag 188</data>
         </plugin>
         </model><model name="cereal_base_189">
-        <pose degrees="true">4.75 2.75 0.9500000000000001 0 0 0</pose>
+        <pose degrees="true">3.25 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_189</name>
@@ -3750,7 +3750,7 @@
             <data>data for tag 189</data>
         </plugin>
         </model><model name="cereal_base_190">
-        <pose degrees="true">3.25 2.25 0.9500000000000001 0 0 -90</pose>
+        <pose degrees="true">2.75 2.25 1.45 0 0 -90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_190</name>
@@ -3761,7 +3761,7 @@
             <data>data for tag 190</data>
         </plugin>
         </model><model name="cereal_base_191">
-        <pose degrees="true">3.0 0.25 1.45 0 0 90</pose>
+        <pose degrees="true">0.75 0.25 0.44999999999999996 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_191</name>
@@ -3772,7 +3772,7 @@
             <data>data for tag 191</data>
         </plugin>
         </model><model name="cereal_base_192">
-        <pose degrees="true">4.75 2.25 1.45 0 0 0</pose>
+        <pose degrees="true">4.75 2.75 0.9500000000000001 0 0 0</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_192</name>
@@ -3783,7 +3783,7 @@
             <data>data for tag 192</data>
         </plugin>
         </model><model name="cereal_base_193">
-        <pose degrees="true">3.0 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">0.25 4.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_193</name>
@@ -3794,7 +3794,7 @@
             <data>data for tag 193</data>
         </plugin>
         </model><model name="cereal_base_194">
-        <pose degrees="true">11.75 5.5 1.95 0 0 180</pose>
+        <pose degrees="true">4.0 0.25 1.45 0 0 90</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_194</name>
@@ -3805,7 +3805,7 @@
             <data>data for tag 194</data>
         </plugin>
         </model><model name="cereal_base_195">
-        <pose degrees="true">1.75 0.25 1.95 0 0 90</pose>
+        <pose degrees="true">4.75 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_195</name>
@@ -3816,7 +3816,7 @@
             <data>data for tag 195</data>
         </plugin>
         </model><model name="cereal_base_196">
-        <pose degrees="true">4.25 2.25 0.9500000000000001 0 0 -90</pose>
+        <pose degrees="true">11.75 5.5 1.95 0 0 180</pose>
         <include>
             <uri>model://cereal1</uri>
             <name>cereal_196</name>
@@ -3827,7 +3827,7 @@
             <data>data for tag 196</data>
         </plugin>
         </model><model name="cereal_base_197">
-        <pose degrees="true">4.0 2.75 1.95 0 0 90</pose>
+        <pose degrees="true">1.75 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal2</uri>
             <name>cereal_197</name>
@@ -3838,7 +3838,7 @@
             <data>data for tag 197</data>
         </plugin>
         </model><model name="cereal_base_198">
-        <pose degrees="true">2.25 2.5 1.45 0 0 180</pose>
+        <pose degrees="true">4.75 2.5 1.45 0 0 0</pose>
         <include>
             <uri>model://cereal3</uri>
             <name>cereal_198</name>
@@ -3849,7 +3849,7 @@
             <data>data for tag 198</data>
         </plugin>
         </model><model name="cereal_base_199">
-        <pose degrees="true">2.75 2.25 1.95 0 0 -90</pose>
+        <pose degrees="true">2.0 0.25 0.9500000000000001 0 0 90</pose>
         <include>
             <uri>model://cereal4</uri>
             <name>cereal_199</name>
