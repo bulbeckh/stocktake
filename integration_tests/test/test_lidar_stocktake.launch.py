@@ -1,4 +1,4 @@
-"""Launch test for the public WebSocket mapping-start contract."""
+"""End-to-end LIDAR mapping, route construction, and stocktake launch test."""
 
 from pathlib import Path
 from time import monotonic
@@ -27,17 +27,18 @@ def generate_test_description():
     ])
 
 
-class TestLidarMapping(unittest.TestCase):
+class TestLidarStocktake(unittest.TestCase):
     startup_timeout_seconds = 60.0
     command_timeout_seconds = 15.0
     mapping_completion_timeout_seconds = 600.0
     route_construction_timeout_seconds = 180.0
+    stocktake_completion_timeout_seconds = 900.0
     websocket_url = "ws://127.0.0.1:19002/ws"
 
     @classmethod
     def setUpClass(cls):
         rclpy.init()
-        cls.probe = rclpy.create_node("lidar_mapping_integration_test_probe")
+        cls.probe = rclpy.create_node("lidar_stocktake_integration_test_probe")
 
     @classmethod
     def tearDownClass(cls):
@@ -85,7 +86,7 @@ class TestLidarMapping(unittest.TestCase):
         self._wait_until("slam_toolbox to become active", lambda: self._lifecycle_state("/slam_toolbox") == State.PRIMARY_STATE_ACTIVE)
         self._wait_until("amcl to become inactive for mapping", lambda: self._lifecycle_state("/amcl") == State.PRIMARY_STATE_INACTIVE)
 
-    def test_mapping_command_path(self):
+    def test_mapping_route_construction_and_stocktake(self):
         self._wait_for_mapping_prerequisites()
         ui = WebSocketUiClient(self.websocket_url, self.command_timeout_seconds)
         try:
@@ -95,6 +96,7 @@ class TestLidarMapping(unittest.TestCase):
             initial_state = ui.connect()
             self.assertEqual("IDLE", initial_state["state"])
             self.assertFalse(initial_state["paused"])
+
             acknowledgement = ui.command_ack("start_mapping")
             self.assertEqual("accepted", acknowledgement["status"], acknowledgement.get("reason"))
             mapping_state = ui.wait_for_state("MAPPING", paused=False)
@@ -114,5 +116,21 @@ class TestLidarMapping(unittest.TestCase):
             self.assertIsNotNone(active_map, f"completed map {map_id!r} was not listed")
             self.assertTrue(active_map["has_map"])
             self.assertTrue(active_map["has_graph"])
+
+            acknowledgement = ui.command_ack("start_stocktake")
+            self.assertEqual("accepted", acknowledgement["status"], acknowledgement.get("reason"))
+            stocktake_state = ui.wait_for_state("NAVIGATING", paused=False)
+            self.assertEqual("NAVIGATING", stocktake_state["state"])
+            result = ui.wait_for_action_result(
+                "stocktake", timeout_seconds=self.stocktake_completion_timeout_seconds
+            )
+            self.assertEqual("succeeded", result["status"], result.get("reason"))
+            details = result["details"]
+            self.assertGreater(details["waypoint_count"], 0)
+            self.assertEqual(details["waypoint_count"], details["waypoints_visited"])
+            self.assertGreater(details["scan_count"], 0)
+            self.assertGreater(details["tag_count"], 0)
+            completion_state = ui.wait_for_state("IDLE", paused=False)
+            self.assertEqual("IDLE", completion_state["state"])
         finally:
             ui.close()

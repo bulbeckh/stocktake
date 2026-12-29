@@ -45,6 +45,7 @@ WebsocketOrchestrationNode::WebsocketOrchestrationNode()
   state_(WorkflowState::IDLE),
   paused_(false),
   has_stored_waypoint_graph_(false),
+  rfid_scan_count_(0),
   navigation_current_world_x_(0.0),
   navigation_current_world_y_(0.0)
 {
@@ -78,7 +79,15 @@ WebsocketOrchestrationNode::WebsocketOrchestrationNode()
   // Explore action (frontier)
   explore_client_ = rclcpp_action::create_client<Explore>(this, "/explore");
 
-  // Navigation to set pose
+  initial_pose_publisher_ = create_publisher<InitialPose>("/initialpose", 10);
+  amcl_pose_subscription_ = create_subscription<InitialPose>(
+    "/amcl_pose", rclcpp::SensorDataQoS(),
+    [this](const InitialPose & pose) {
+      if (pose.header.frame_id == "map") {
+        amcl_pose_stamp_ns_ = rclcpp::Time(pose.header.stamp).nanoseconds();
+      }
+    });
+
   navigate_to_pose_client_ = rclcpp_action::create_client<NavigateToPose>(this, "/navigate_to_pose");
 
   // Map save
@@ -247,11 +256,18 @@ void WebsocketOrchestrationNode::handle_route_construction_complete_on_io_thread
     return;
   }
 
+  geometry_msgs::msg::TransformStamped transform;
+  if (lookup_robot_transform_in_map(transform)) {
+    mapping_pose_ = MappingPose{active_map_id_, transform};
+    RCLCPP_INFO(get_logger(), "Captured final mapping pose for %s", active_map_id_.c_str());
+  }
   transition_to(WorkflowState::IDLE, false);
   RCLCPP_INFO(get_logger(), "State change: CONSTRUCTING_ROUTE -> IDLE");
 }
 
-void WebsocketOrchestrationNode::handle_navigation_complete_on_io_thread()
+void WebsocketOrchestrationNode::handle_navigation_complete_on_io_thread(
+  bool succeeded,
+  const std::string & reason)
 {
   if (state_ != WorkflowState::NAVIGATING) {
     RCLCPP_WARN(
@@ -268,6 +284,7 @@ void WebsocketOrchestrationNode::handle_navigation_complete_on_io_thread()
     return;
   }
 
+  broadcast_action_result("stocktake", succeeded, reason);
   transition_to(WorkflowState::IDLE, false);
   RCLCPP_INFO(get_logger(), "State change: NAVIGATING -> IDLE");
 }

@@ -10,10 +10,39 @@
 namespace stocktake_orchestration2
 {
 
+void WebsocketOrchestrationNode::wait_for_localization(
+  std::chrono::steady_clock::time_point deadline)
+{
+  const auto current_time = now();
+  const auto pose_stamp = amcl_pose_stamp_ns_.load();
+  const auto pose_time = rclcpp::Time(pose_stamp, current_time.get_clock_type());
+  if (pose_stamp > initial_pose_sent_ns_ && pose_time <= current_time &&
+    current_time - pose_time < rclcpp::Duration::from_seconds(1.0) &&
+    tf_buffer_.canTransform("map", "odom", current_time))
+  {
+    RCLCPP_INFO(get_logger(), "AMCL pose and current map to odom transform available");
+    run_navigation_workflow();
+    return;
+  }
+  if (std::chrono::steady_clock::now() >= deadline) {
+    mark_navigation_complete(
+      false, "Timed out waiting for AMCL pose and current map to odom transform.");
+    return;
+  }
+  localization_timer_.expires_after(std::chrono::milliseconds(50));
+  localization_timer_.async_wait(
+    [this, deadline](const boost::system::error_code & error) {
+      if (!error) {
+        wait_for_localization(deadline);
+      }
+    });
+}
+
 void WebsocketOrchestrationNode::run_navigation_workflow()
 {
   geometry_msgs::msg::TransformStamped current_transform;
   if (!lookup_robot_transform_in_map(current_transform)) {
+    mark_navigation_complete(false, "Unable to determine the robot pose in the map frame.");
     return;
   }
 
@@ -34,6 +63,7 @@ void WebsocketOrchestrationNode::run_navigation_workflow()
 
   if (closest_node == nullptr) {
     RCLCPP_WARN(get_logger(), "No waypoint nodes are available in the stored graph");
+    mark_navigation_complete(false, "No waypoint nodes are available in the stored graph.");
     return;
   }
 
@@ -47,8 +77,6 @@ void WebsocketOrchestrationNode::run_navigation_workflow()
     closest_node->pixel_y,
     closest_node->node_type.c_str());
 
-  visited_navigation_node_ids_.clear();
-  rfid_scan_observations_.clear();
   navigation_current_world_x_ = current_transform.transform.translation.x;
   navigation_current_world_y_ = current_transform.transform.translation.y;
   continue_navigation_workflow();
@@ -71,7 +99,7 @@ void WebsocketOrchestrationNode::continue_navigation_workflow()
   if (visited_navigation_node_ids_.size() >= stored_waypoint_graph_.nodes_by_id.size()) {
     RCLCPP_INFO(get_logger(), "All waypoint nodes have been visited");
     log_rfid_scan_summary();
-    mark_navigation_complete();
+    mark_navigation_complete(true);
     return;
   }
 
@@ -80,7 +108,7 @@ void WebsocketOrchestrationNode::continue_navigation_workflow()
 
   if (next_node == nullptr) {
     RCLCPP_WARN(get_logger(), "Failed to find an unvisited node during greedy navigation");
-    mark_navigation_complete();
+    mark_navigation_complete(false, "Failed to find an unvisited waypoint node.");
     return;
   }
 
@@ -103,7 +131,7 @@ void WebsocketOrchestrationNode::send_navigation_goal_to_node(const StoredWaypoi
 {
   if (!navigate_to_pose_client_->wait_for_action_server(std::chrono::seconds(0))) {
     RCLCPP_ERROR(get_logger(), "NavigateToPose action server /navigate_to_pose is not available");
-    mark_navigation_complete();
+    mark_navigation_complete(false, "NavigateToPose action server is not available.");
     return;
   }
 
@@ -133,7 +161,7 @@ void WebsocketOrchestrationNode::send_navigation_goal_to_node(const StoredWaypoi
     [this, node](const NavigateToPoseGoalHandle::SharedPtr & goal_handle) {
       if (!goal_handle) {
         RCLCPP_ERROR(get_logger(), "NavigateToPose goal was rejected for node_id=%u", node.id);
-        mark_navigation_complete();
+        mark_navigation_complete(false, "NavigateToPose goal was rejected.");
         return;
       }
 
@@ -179,7 +207,7 @@ void WebsocketOrchestrationNode::handle_navigation_goal_result(
       break;
   }
 
-  mark_navigation_complete();
+  mark_navigation_complete(false, "NavigateToPose did not complete successfully.");
 }
 
 void WebsocketOrchestrationNode::request_rfid_scan_at_node(const StoredWaypointNode & node)
@@ -208,6 +236,7 @@ void WebsocketOrchestrationNode::handle_rfid_scan_response(
   rclcpp::Client<RFIDScan>::SharedFuture future)
 {
   const auto response = future.get();
+  ++rfid_scan_count_;
   RCLCPP_INFO(
     get_logger(),
     "RFID scan complete at waypoint node_id=%u: observed %zu tags",

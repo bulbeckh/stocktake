@@ -166,6 +166,11 @@ void WebsocketOrchestrationNode::handle_client_message(
       return;
     }
 
+    if (*map_id != previous_map_id) {
+      mapping_pose_.reset();
+      amcl_pose_stamp_ns_ = 0;
+      initial_pose_sent_ns_ = 0;
+    }
     if (!prepare_navigation_lifecycle()) {
       restore_previous_map();
       session->send_text(
@@ -259,6 +264,17 @@ void WebsocketOrchestrationNode::broadcast_rfid_scan_observation(
     });
 }
 
+void WebsocketOrchestrationNode::broadcast_action_result(
+  const std::string & action,
+  bool succeeded,
+  const std::string & reason)
+{
+  const std::string message = make_action_result_message(action, succeeded, reason);
+  for (const auto & session : sessions_) {
+    session->send_text(message);
+  }
+}
+
 std::string WebsocketOrchestrationNode::make_state_update_message() const
 {
   return "{\"type\":\"state_update\",\"state\":\"" + state_to_string(state_) +
@@ -284,6 +300,25 @@ std::string WebsocketOrchestrationNode::make_rfid_scan_observation_message(
   }
 
   body += "]}";
+  return body;
+}
+
+std::string WebsocketOrchestrationNode::make_action_result_message(
+  const std::string & action,
+  bool succeeded,
+  const std::string & reason) const
+{
+  std::string body = "{\"type\":\"action_result\",\"action\":\"" + escape_json(action) +
+    "\",\"status\":\"" + (succeeded ? "succeeded" : "failed") +
+    "\",\"details\":{\"waypoints_visited\":" +
+    std::to_string(visited_navigation_node_ids_.size()) +
+    ",\"waypoint_count\":" + std::to_string(stored_waypoint_graph_.nodes_by_id.size()) +
+    ",\"scan_count\":" + std::to_string(rfid_scan_count_) +
+    ",\"tag_count\":" + std::to_string(rfid_scan_observations_.size()) + "}";
+  if (!reason.empty()) {
+    body += ",\"reason\":\"" + escape_json(reason) + "\"";
+  }
+  body += "}";
   return body;
 }
 

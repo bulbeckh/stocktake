@@ -1,7 +1,10 @@
 #ifndef STOCKTAKE_ORCHESTRATION2__WEBSOCKET_ORCHESTRATION_NODE_HPP_
 #define STOCKTAKE_ORCHESTRATION2__WEBSOCKET_ORCHESTRATION_NODE_HPP_
 
+#include <atomic>
+#include <chrono>
 #include <deque>
+#include <optional>
 #include <memory>
 #include <string>
 #include <thread>
@@ -10,6 +13,7 @@
 #include <vector>
 
 #include <boost/asio/io_context.hpp>
+#include <boost/asio/steady_timer.hpp>
 #include <boost/asio/ip/tcp.hpp>
 #include <boost/beast/core/flat_buffer.hpp>
 #include <boost/beast/http/message.hpp>
@@ -18,6 +22,7 @@
 
 #include <explore_lite_msgs/action/explore.hpp>
 #include <geometry_msgs/msg/pose_stamped.hpp>
+#include <geometry_msgs/msg/pose_with_covariance_stamped.hpp>
 #include <geometry_msgs/msg/transform_stamped.hpp>
 #include <gazebo_rfid_plugin/srv/rfid_scan.hpp>
 #include <lifecycle_msgs/msg/state.hpp>
@@ -179,13 +184,13 @@ private:
   void transition_to(WorkflowState new_state, bool paused);
   void handle_mapping_complete_on_io_thread();
   void handle_route_construction_complete_on_io_thread();
-  void handle_navigation_complete_on_io_thread();
+  void handle_navigation_complete_on_io_thread(bool succeeded, const std::string & reason);
   void on_enter_mapping_from_idle();
   void on_enter_constructing_route_from_mapping();
   void on_enter_navigating_from_idle();
   void mark_mapping_complete();
   void mark_route_construction_complete();
-  void mark_navigation_complete();
+  void mark_navigation_complete(bool succeeded, const std::string & reason = "");
 
   // Mapping
   
@@ -225,6 +230,7 @@ private:
   
   /* @brief Start navigation phase by navigating to first waypoint */
   void run_navigation_workflow();
+  void wait_for_localization(std::chrono::steady_clock::time_point deadline);
 
   /* @brief Called once for each waypoint. Finds closest unvisited waypoint and calls NavigateToPose service */
   void continue_navigation_workflow();
@@ -272,6 +278,9 @@ private:
     const StoredWaypointNode & node,
     const RFIDScan::Response & response);
 
+  /* @brief Send the terminal outcome of an orchestration action to all websocket sessions */
+  void broadcast_action_result(const std::string & action, bool succeeded, const std::string & reason);
+
   /* @brief Create a websocket message with the list of available maps for web UI */
   std::string make_maps_list_message() const;
 
@@ -285,6 +294,9 @@ private:
   std::string make_rfid_scan_observation_message(
     const StoredWaypointNode & node,
     const RFIDScan::Response & response) const;
+
+  std::string make_action_result_message(
+    const std::string & action, bool succeeded, const std::string & reason) const;
 
   /* @brief Create a health-check message for web UI */
   std::string make_healthcheck_body() const;
@@ -318,6 +330,19 @@ private:
   // Transform buffers for robot pose in map frame
   tf2_ros::Buffer tf_buffer_;
   tf2_ros::TransformListener tf_listener_;
+
+  using InitialPose = geometry_msgs::msg::PoseWithCovarianceStamped;
+  struct MappingPose
+  {
+    std::string map_id;
+    geometry_msgs::msg::TransformStamped transform;
+  };
+  std::optional<MappingPose> mapping_pose_;
+  rclcpp::Publisher<InitialPose>::SharedPtr initial_pose_publisher_;
+  rclcpp::Subscription<InitialPose>::SharedPtr amcl_pose_subscription_;
+  std::atomic<int64_t> amcl_pose_stamp_ns_{0};
+  int64_t initial_pose_sent_ns_{0};
+  boost::asio::steady_timer localization_timer_{io_context_};
 
   // ROS2 Client Handlers
   rclcpp_action::Client<Explore>::SharedPtr explore_client_;
@@ -356,6 +381,7 @@ private:
   // Navigation phase objects
   std::unordered_set<uint32_t> visited_navigation_node_ids_;
   std::vector<RFIDTagObservation> rfid_scan_observations_;
+  std::size_t rfid_scan_count_;
   double navigation_current_world_x_;
   double navigation_current_world_y_;
 

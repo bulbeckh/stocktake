@@ -121,6 +121,20 @@ bool WebsocketOrchestrationNode::prepare_navigation_lifecycle()
     lifecycle_startup_thread_.join();
   }
 
+  const bool handoff = mapping_pose_ && mapping_pose_->map_id == active_map_id_ &&
+    !slam_toolbox_lifecycle_node_name_.empty() && !amcl_lifecycle_node_name_.empty();
+  if (handoff) {
+    geometry_msgs::msg::TransformStamped current;
+    if (!lookup_robot_transform_in_map(current) ||
+      rclcpp::Time(current.header.stamp) < rclcpp::Time(mapping_pose_->transform.header.stamp) ||
+      now() - rclcpp::Time(current.header.stamp) > rclcpp::Duration::from_seconds(1.0))
+    {
+      RCLCPP_ERROR(get_logger(), "No recent SLAM pose for map %s", active_map_id_.c_str());
+      return false;
+    }
+    mapping_pose_->transform = current;
+  }
+
   if (!slam_toolbox_lifecycle_node_name_.empty() &&
     !ensure_lifecycle_node_inactive(slam_toolbox_lifecycle_node_name_))
   {
@@ -133,6 +147,24 @@ bool WebsocketOrchestrationNode::prepare_navigation_lifecycle()
     return false;
   }
 
+  if (handoff) {
+    const auto & transform = mapping_pose_->transform;
+    InitialPose pose;
+    pose.header = transform.header;
+    pose.pose.pose.position.x = transform.transform.translation.x;
+    pose.pose.pose.position.y = transform.transform.translation.y;
+    pose.pose.pose.orientation = transform.transform.rotation;
+    // Initial standard deviations of 0.1 m in x/y and 0.1 rad in yaw.
+    pose.pose.covariance[0] = 0.01;
+    pose.pose.covariance[7] = 0.01;
+    pose.pose.covariance[35] = 0.01;
+    initial_pose_sent_ns_ = now().nanoseconds();
+    initial_pose_publisher_->publish(pose);
+    RCLCPP_INFO(
+      get_logger(), "Published AMCL initial pose for %s at (%.3f, %.3f)",
+      active_map_id_.c_str(), pose.pose.pose.position.x, pose.pose.pose.position.y);
+    mapping_pose_.reset();
+  }
   return true;
 }
 
@@ -266,7 +298,11 @@ bool WebsocketOrchestrationNode::change_lifecycle_state(
     node_name.c_str());
 
   auto future = client->async_send_request(request);
-  if (future.wait_for(std::chrono::seconds(5)) != std::future_status::ready) {
+  // SLAM Toolbox can wait for its map update thread to finish on deactivation.
+  const auto timeout = node_name == slam_toolbox_lifecycle_node_name_ &&
+    transition_id == lifecycle_msgs::msg::Transition::TRANSITION_DEACTIVATE ?
+    std::chrono::seconds(10) : std::chrono::seconds(5);
+  if (future.wait_for(timeout) != std::future_status::ready) {
     RCLCPP_ERROR(
       get_logger(),
       "Timed out waiting for lifecycle %s on %s",

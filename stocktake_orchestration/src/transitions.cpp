@@ -10,13 +10,19 @@ void WebsocketOrchestrationNode::on_enter_navigating_from_idle()
   RCLCPP_INFO(
     get_logger(),
     "Starting NAVIGATING workflow with stored waypoint graph");
+  visited_navigation_node_ids_.clear();
+  rfid_scan_observations_.clear();
+  rfid_scan_count_ = 0;
   if (!prepare_navigation_lifecycle()) {
-    RCLCPP_ERROR(get_logger(), "Failed to prepare lifecycle nodes for navigation");
-    mark_navigation_complete();
+    mark_navigation_complete(false, "Failed to prepare localization for navigation.");
     return;
   }
 
-  run_navigation_workflow();
+  if (amcl_lifecycle_node_name_.empty()) {
+    run_navigation_workflow();
+    return;
+  }
+  wait_for_localization(std::chrono::steady_clock::now() + std::chrono::seconds(10));
 }
 
 void WebsocketOrchestrationNode::on_enter_mapping_from_idle()
@@ -86,17 +92,22 @@ void WebsocketOrchestrationNode::mark_route_construction_complete()
     });
 }
 
-void WebsocketOrchestrationNode::mark_navigation_complete()
+void WebsocketOrchestrationNode::mark_navigation_complete(
+  bool succeeded,
+  const std::string & reason)
 {
   boost::asio::post(
     io_context_,
-    [this]() {
-      handle_navigation_complete_on_io_thread();
+    [this, succeeded, reason]() {
+      handle_navigation_complete_on_io_thread(succeeded, reason);
     });
 }
 
 void WebsocketOrchestrationNode::start_mapping()
 {
+  mapping_pose_.reset();
+  amcl_pose_stamp_ns_ = 0;
+  initial_pose_sent_ns_ = 0;
   transition_to(WorkflowState::MAPPING, false);
   RCLCPP_INFO(get_logger(), "State change: IDLE -> MAPPING");
   on_enter_mapping_from_idle();

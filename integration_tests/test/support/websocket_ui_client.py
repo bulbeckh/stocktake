@@ -104,6 +104,17 @@ class WebSocketUiClient:
             timeout_seconds,
         )
 
+    def wait_for_action_result(
+        self, action: str, timeout_seconds: float | None = None
+    ) -> Message:
+        """Wait for the terminal result of a workflow action."""
+        return self.wait_for(
+            lambda message: (
+                message.get("type") == "action_result" and message.get("action") == action
+            ),
+            timeout_seconds,
+        )
+
     def wait_for_mapping_completion(self, timeout_seconds: float) -> Message:
         """Wait for mapping to hand off to route construction.
 
