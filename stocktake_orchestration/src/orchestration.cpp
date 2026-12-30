@@ -99,6 +99,8 @@ WebsocketOrchestrationNode::WebsocketOrchestrationNode()
   // Swagger node service
   generate_waypoint_graph_client_ = create_client<stocktake_nvidia_swagger_msgs::srv::GenerateWaypointGraph>("/generate_waypoint_graph");
 
+  rfid_scan_publisher_ = create_publisher<gazebo_rfid_plugin::msg::WaypointRFIDScan>(
+    "/stocktake/rfid_scans", 10);
   // RFID scan service
   rfid_scan_client_ = create_client<RFIDScan>("/rfid_scanner/scan_request");
 

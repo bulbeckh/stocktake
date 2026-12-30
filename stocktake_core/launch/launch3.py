@@ -86,17 +86,8 @@ def navigation_opaque_function(context, stocktake_core_dir, bringup_dir, *args, 
 
     robot_type = LaunchConfiguration('robot_type').perform(context)
 
-    ## Merge the nav2 main and costmaps file and then overwrite some values
-    if robot_type=='lidar':
-        costmap_path = os.path.join(stocktake_core_dir, 'config', 'lidar_costmaps.yaml')
-    elif robot_type=='rgbd':
-        costmap_path = os.path.join(stocktake_core_dir, 'config', 'rgbd_costmaps.yaml')
-    elif robot_type=='stereo':
-        ## TODO Add new stereo costmap configuration (might be same as rgbd)
-        costmap_path = os.path.join(stocktake_core_dir, 'config', 'rgbd_costmaps.yaml')
-    elif robot_type=='mono':
-        ## TODO Add new mono costmap configuration (might be same as rgbd)
-        costmap_path = os.path.join(stocktake_core_dir, 'config', 'rgbd_costmaps.yaml')
+    costmap_type = 'rgbd' if robot_type == 'mono' else robot_type
+    costmap_path = os.path.join(stocktake_core_dir, 'config', f'{costmap_type}_costmaps.yaml')
 
     ## True if we are skipping all SLAM and retrieving transform chain (map -> odom -> base_link) from gz
     bypass_slam_val = LaunchConfiguration('bypass_slam').perform(context)

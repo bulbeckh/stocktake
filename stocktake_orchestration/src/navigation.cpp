@@ -254,6 +254,11 @@ void WebsocketOrchestrationNode::handle_rfid_scan_response(
     "RFID scan complete at waypoint node_id=%u: observed %zu tags",
     node.id,
     response->response.scan.size());
+  gazebo_rfid_plugin::msg::WaypointRFIDScan scan;
+  scan.waypoint_node_id = node.id;
+  scan.response = response->response;
+  scan.response.header.stamp = scan.response.time;
+  rfid_scan_publisher_->publish(scan);
   broadcast_rfid_scan_observation(node, *response);
 
   for (const auto & tag : response->response.scan) {

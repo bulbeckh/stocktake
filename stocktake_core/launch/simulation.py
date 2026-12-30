@@ -1,7 +1,10 @@
 ### Launchfile for simulation start
 
+import json
 import os
+import shutil
 import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from ament_index_python.packages import get_package_share_directory
@@ -50,6 +53,30 @@ Lastly, if we are bypassing slam (during debug), we should be able to
 retrieve robot pose (and compute map -> odom) directly. We launch:
     - Robot Pose Bridge
     - Pose TF Publisher'''
+
+def _save_world_artifacts(world_file: Path, generated_store: Path, directory: Path):
+    world = directory / "world"
+    (world / "generate").mkdir(parents=True)
+    store = world / "generate" / generated_store.name
+    shutil.copy2(generated_store, store)
+    # Keep the archived world usable after the temporary directory is removed.
+    (world / world_file.name).write_text(
+        world_file.read_text().replace(generated_store.as_uri(), "file://generate/out_generated.sdf")
+    )
+
+    tags = []
+    for model in ET.parse(store).findall("./model/model"):
+        plugin = model.find('plugin[@name="RFIDTagPlugin"]')
+        if plugin is None:
+            continue
+        x, y, z, roll, pitch, yaw = map(float, model.findtext("pose").split())
+        tags.append({
+            "uid": plugin.findtext("uid"), "data": plugin.findtext("data"),
+            "model": model.attrib["name"],
+            "world_position_m": [x, y, z], "world_rpy_deg": [roll, pitch, yaw],
+        })
+    (directory / "rfid_ground_truth.json").write_text(json.dumps(tags, indent=2) + "\n")
+
 
 def generate_launch_description() -> LaunchDescription:
 
@@ -377,6 +404,7 @@ def generate_launch_description() -> LaunchDescription:
 
     ld = LaunchDescription()
 
+    ld.add_action(DeclareLaunchArgument("artifact_dir", default_value=""))
     ld.add_action(declare_robot_type_cmd)
     ld.add_action(declare_use_client_cmd)
     ld.add_action(declare_bypass_slam_cmd)
@@ -384,6 +412,9 @@ def generate_launch_description() -> LaunchDescription:
     def start_gazebo(event, context):
         if event.returncode != 0:
             raise RuntimeError('Failed to generate the Gazebo world')
+        artifact_dir = LaunchConfiguration("artifact_dir").perform(context)
+        if artifact_dir:
+            _save_world_artifacts(world_file, generated_store, Path(artifact_dir))
         return [gazebo_server]
 
     ld.add_action(RegisterEventHandler(OnShutdown(on_shutdown=lambda event, context: world_dir.cleanup())))

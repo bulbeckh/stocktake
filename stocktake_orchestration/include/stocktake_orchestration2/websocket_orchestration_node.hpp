@@ -24,6 +24,7 @@
 #include <geometry_msgs/msg/pose_stamped.hpp>
 #include <geometry_msgs/msg/pose_with_covariance_stamped.hpp>
 #include <geometry_msgs/msg/transform_stamped.hpp>
+#include <gazebo_rfid_plugin/msg/waypoint_rfid_scan.hpp>
 #include <gazebo_rfid_plugin/srv/rfid_scan.hpp>
 #include <lifecycle_msgs/msg/state.hpp>
 #include <lifecycle_msgs/srv/change_state.hpp>
@@ -351,6 +352,7 @@ private:
   rclcpp::Client<nav2_msgs::srv::LoadMap>::SharedPtr map_loader_client_;
   rclcpp::Client<stocktake_nvidia_swagger_msgs::srv::GenerateWaypointGraph>::SharedPtr generate_waypoint_graph_client_;
   rclcpp::Client<RFIDScan>::SharedPtr rfid_scan_client_;
+  rclcpp::Publisher<gazebo_rfid_plugin::msg::WaypointRFIDScan>::SharedPtr rfid_scan_publisher_;
   std::unordered_map<std::string, rclcpp::Client<ChangeState>::SharedPtr> lifecycle_change_clients_;
   std::unordered_map<std::string, rclcpp::Client<GetState>::SharedPtr> lifecycle_get_clients_;
 

@@ -11,10 +11,12 @@ from rclpy.qos import DurabilityPolicy, QoSProfile
 from rclpy.time import Time
 from tf2_ros import Buffer, TransformException, TransformListener
 
+from support.mapping_system import TestRecordedBag, prepare_artifacts
 from support.mapping_test import MappingTestCase
 
 
 def generate_test_description():
+    prepare_artifacts("rgbd_mapping")
     system_launch = Path(__file__).with_name("rgbd_mapping_system.launch.py")
     return LaunchDescription([
         IncludeLaunchDescription(PythonLaunchDescriptionSource(str(system_launch))),

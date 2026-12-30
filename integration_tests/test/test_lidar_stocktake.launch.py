@@ -10,10 +10,12 @@ from lifecycle_msgs.msg import State
 from lifecycle_msgs.srv import GetState
 import rclpy
 
+from support.mapping_system import TestRecordedBag, prepare_artifacts
 from support.mapping_test import MappingTestCase
 
 
 def generate_test_description():
+    prepare_artifacts("lidar_stocktake")
     system_launch = Path(__file__).with_name("lidar_mapping_system.launch.py")
     return LaunchDescription([
         IncludeLaunchDescription(PythonLaunchDescriptionSource(str(system_launch))),
