@@ -51,12 +51,14 @@ class TestRecordedBag(unittest.TestCase):
                 self.assertEqual(counts.get("/stocktake/rfid_scans", 0), sum(1 for _ in stream))
 
 
-def record_bag(directory: Path, robot_type: str) -> ExecuteProcess:
+def record_bag(directory: Path, robot_type: str, *, mapping: bool) -> ExecuteProcess:
     topics = ["/clock", "/tf", "/tf_static", "/odom", "/rosout"]
     if robot_type == "stereo":
-        # This scenario only exercises visual localisation.
-        topics.extend(["/camera/left/image_raw", "/camera/right/image_raw"])
-    else:
+        topics.extend([
+            "/camera/left/image_raw", "/camera/right/image_raw",
+            "/camera/left/camera_info", "/camera/right/camera_info", "/camera/pointcloud",
+        ])
+    if mapping:
         topics.extend([
             "/cmd_vel", "/cmd_vel_smoothed",
             "/map", "/map_updates", "/stocktake/rfid_scans",
@@ -129,7 +131,7 @@ def mapping_system(robot_type: str, sensor_nodes: list, port: int) -> LaunchDesc
     )
 
     return LaunchDescription([
-        record_bag(directory, robot_type),
+        record_bag(directory, robot_type, mapping=True),
         simulation,
         Node(package="tf2_ros", executable="static_transform_publisher", name="base_link_robot_base_transform", arguments=["--frame-id", "base_link", "--child-frame-id", "robot_base"], parameters=[{"use_sim_time": True}]),
         *sensor_nodes,

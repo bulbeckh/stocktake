@@ -17,12 +17,16 @@ if(BUILD_TESTING)
   add_launch_test(test/test_rgbd_mapping.launch.py
     TIMEOUT 1800
     ${test_environment})
+  add_launch_test(test/test_stereo_mapping.launch.py
+    TIMEOUT 1800
+    ${test_environment})
   add_launch_test(test/test_stereo_localization.launch.py
     TIMEOUT 180
     ${test_environment})
   set_tests_properties(
     test_test_lidar_stocktake.launch.py
     test_test_rgbd_mapping.launch.py
+    test_test_stereo_mapping.launch.py
     test_test_stereo_localization.launch.py
     PROPERTIES RUN_SERIAL TRUE)
 endif()

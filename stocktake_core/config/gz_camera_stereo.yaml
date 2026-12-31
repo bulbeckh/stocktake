@@ -1,7 +1,7 @@
 Camera:
   name: "gazebo_stereo_1024"
   setup: "stereo"
-  # Rectified perspective views with a 90-degree horizontal field of view.
+  # Parallel perspective cameras with a 90-degree horizontal field of view.
   model: "perspective"
   fx: 512.0
   fy: 512.0
@@ -19,27 +19,24 @@ Camera:
   # 512 px × 0.10 m baseline
   focal_x_baseline: 51.2
 
+# ROS 2 node remapping passes -r, which run_slam also reads as --rectify.
+# The parallel cameras already produce the target perspective images.
 StereoRectifier:
-  model: "fisheye"
-  # robot-stereo/robot.sdf scales the custom lens to a 180-degree field of view.
-  # r = 512 tan(theta / 4) / tan(pi / 8), fitted to OpenCV's fisheye polynomial.
-  K_left: [309.019336, 0.0, 511.5,
-           0.0, 309.019336, 511.5,
+  model: "perspective"
+  K_left: [512.0, 0.0, 511.5,
+           0.0, 512.0, 511.5,
            0.0, 0.0, 1.0]
-  K_right: [309.019336, 0.0, 511.5,
-            0.0, 309.019336, 511.5,
+  K_right: [512.0, 0.0, 511.5,
+            0.0, 512.0, 511.5,
             0.0, 0.0, 1.0]
-  D_left: [0.0208333004, 0.000520946426, 0.000013048313, 0.000000391155671]
-  D_right: [0.0208333004, 0.000520946426, 0.000013048313, 0.000000391155671]
-
-  # Rotate each optical frame into the forward-facing rectified frame.
-  # Gazebo pitch about +Y becomes rotation about optical -X.
+  D_left: [0.0, 0.0, 0.0, 0.0, 0.0]
+  D_right: [0.0, 0.0, 0.0, 0.0, 0.0]
   R_left: [1.0, 0.0, 0.0,
-           0.0, 0.983843693, 0.179029573,
-           0.0, -0.179029573, 0.983843693]
+           0.0, 1.0, 0.0,
+           0.0, 0.0, 1.0]
   R_right: [1.0, 0.0, 0.0,
-            0.0, 0.983843693, -0.179029573,
-            0.0, 0.179029573, 0.983843693]
+            0.0, 1.0, 0.0,
+            0.0, 0.0, 1.0]
 
 Initializer:
   num_ransac_iterations: 200

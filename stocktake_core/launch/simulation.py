@@ -9,13 +9,14 @@ from pathlib import Path
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import (DeclareLaunchArgument, ExecuteProcess, IncludeLaunchDescription,
-                            OpaqueFunction, RegisterEventHandler)
+from launch.actions import (DeclareLaunchArgument, ExecuteProcess, GroupAction, IncludeLaunchDescription,
+                            OpaqueFunction, RegisterEventHandler, SetEnvironmentVariable)
 from launch.conditions import IfCondition, UnlessCondition
 from launch.event_handlers import OnProcessExit, OnShutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration, PythonExpression
-from launch_ros.actions import Node
+from launch.substitutions import EnvironmentVariable, LaunchConfiguration, PythonExpression
+from launch_ros.actions import Node, SetParameter, SetRemap
+from launch_ros.substitutions import FindPackageShare
 from nav2_common.launch import RewrittenYaml
 
 '''This simulation launch file launches all of our simulation (gazebo) nodes, processes, and assets.
@@ -44,6 +45,8 @@ If we are using RGB-D robot:
 If we are using Stereo RGB robot:
     - Camera Colour Left Bridge
     - Camera Colour Right Bridge
+    - Camera Info Bridge
+    - Stereo Disparity and Point Cloud Processing
 
 If we are using Mono RGB robot:
     - Camera Colour Bridge
@@ -224,7 +227,7 @@ def generate_launch_description() -> LaunchDescription:
     Stereo: /camera/left/image_raw and /camera/right/image_raw
     RGB-D: /camera/color/image_raw and /camera/depth/image_raw
 
-    Additionally, we publish the camera_info to TODO'''
+    Stereo also publishes /camera/left/camera_info and /camera/right/camera_info.'''
 
     ### RGB-D bridges
     rgbd_color_bridge_cmd = Node(
@@ -293,44 +296,85 @@ def generate_launch_description() -> LaunchDescription:
     )
 
     ### Stereo bridges
+    stereo_only = IfCondition(PythonExpression(["'", robot_type, "' == 'stereo'"]))
+    stereo_sensor_path = '/world/default/model/store_layout/model/robotmodel/link/camera_front/sensor'
     stereo_left_bridge_cmd = Node(
-            condition=IfCondition(PythonExpression(["'", LaunchConfiguration('robot_type'), "' == 'stereo' "])),
+            condition=stereo_only,
             package="ros_gz_image",
             executable="image_bridge",
             name="left_camera_image_bridge",
             output="screen",
             arguments=[
-                '/world/default/model/store_layout/model/robotmodel/link/camera_front/sensor/left_camera/image'
+                f'{stereo_sensor_path}/left_camera/image'
             ],
             parameters=[{"use_sim_time": True}],
             remappings=[
                 (
-                    "/world/default/model/store_layout/model/robotmodel/link/camera_front/sensor/left_camera/image",
+                    f'{stereo_sensor_path}/left_camera/image',
                     "/camera/left/image_raw",
                 ),
             ],
     )
 
     stereo_right_bridge_cmd = Node(
-            condition=IfCondition(PythonExpression(["'", LaunchConfiguration('robot_type'), "' == 'stereo' "])),
+            condition=stereo_only,
             package="ros_gz_image",
             executable="image_bridge",
             name="right_camera_image_bridge",
             output="screen",
             arguments=[
-                '/world/default/model/store_layout/model/robotmodel/link/camera_front/sensor/right_camera/image'
+                f'{stereo_sensor_path}/right_camera/image'
             ],
             parameters=[{"use_sim_time": True}],
             remappings=[
                 (
-                    "/world/default/model/store_layout/model/robotmodel/link/camera_front/sensor/right_camera/image",
+                    f'{stereo_sensor_path}/right_camera/image',
                     "/camera/right/image_raw",
                 ),
             ],
     )
 
-    ## TODO In the stereo and mono bridges, we need to use something like 'depth_image_proc' to produce a pointcloud2
-    ## from the images
+    stereo_info_bridge_cmd = Node(
+        condition=stereo_only,
+        package='ros_gz_bridge',
+        executable='parameter_bridge',
+        name='stereo_camera_info_bridge',
+        output='screen',
+        arguments=[
+            f'{stereo_sensor_path}/{side}_camera/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo'
+            for side in ('left', 'right')
+        ],
+        remappings=[
+            (f'{stereo_sensor_path}/{side}_camera/camera_info', f'/camera/{side}/camera_info')
+            for side in ('left', 'right')
+        ],
+        parameters=[{'use_sim_time': True}],
+    )
+
+    stereo_processing_cmd = GroupAction(
+        condition=stereo_only,
+        actions=[
+            # Keep OpenCV loaded while the component container shuts down its worker threads.
+            SetEnvironmentVariable(
+                'LD_PRELOAD',
+                ['libopencv_calib3d.so ', EnvironmentVariable('LD_PRELOAD', default_value='')],
+            ),
+            SetParameter(name='use_sim_time', value=True),
+            SetParameter(name='queue_size', value=30),
+            SetRemap(src='/camera/points2', dst='/camera/pointcloud'),
+            IncludeLaunchDescription(
+                PythonLaunchDescriptionSource([
+                    FindPackageShare('stereo_image_proc'), '/launch/stereo_image_proc.launch.py',
+                ]),
+                launch_arguments={
+                    'namespace': 'camera',
+                    'launch_image_proc': 'true',
+                    'approximate_sync': 'false',
+                    'avoid_point_cloud_padding': 'true',
+                }.items(),
+            ),
+        ],
+    )
 
     ### Mono bridges
     mono_bridge_cmd = Node(
@@ -351,8 +395,7 @@ def generate_launch_description() -> LaunchDescription:
             ],
     )
 
-    ## TODO In the stereo and mono bridges, we need to use something like 'depth_image_proc' to produce a pointcloud2
-    ## from the images
+    ## TODO Produce a point cloud from the mono image stream.
 
     ## Gazebo RFID Scan service bridge (custom)
     rfid_scan_service_bridge = Node(
@@ -435,6 +478,8 @@ def generate_launch_description() -> LaunchDescription:
     ld.add_action(rgbd_pointcloud_bridge_cmd)
     ld.add_action(stereo_left_bridge_cmd)
     ld.add_action(stereo_right_bridge_cmd)
+    ld.add_action(stereo_info_bridge_cmd)
+    ld.add_action(stereo_processing_cmd)
     ld.add_action(mono_bridge_cmd)
 
     # Robot pose bridges

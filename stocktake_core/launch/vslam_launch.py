@@ -16,8 +16,6 @@ def launch_stella(context, stocktake_core_dir):
         '-c', os.path.join(stocktake_core_dir, 'config', config),
         '--viewer', 'none' if stereo else 'iridescence_viewer',
     ]
-    if stereo:
-        arguments.append('--rectify')
 
     stella = Node(
         package='stella_vslam_ros',
@@ -36,8 +34,7 @@ def launch_stella(context, stocktake_core_dir):
     if not stereo:
         return [stella]
 
-    # Stella looks up the left image's frame ID for the rectified pose.
-    # Rectification removes the sensor pitch but preserves its optical centre.
+    # Stella looks up the optical frame from the left image header.
     left_camera = Node(
         package='tf2_ros',
         executable='static_transform_publisher',
